@@ -1,0 +1,891 @@
+client:495 [vite] connecting...
+client:618 [vite] connected.
+chunk-EWTE5DHJ.js?v=33d4085c:12 Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+index-DqKo78jp.js:19023 Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+MessageBoxBase.js:374 UniversalAPI.VERSION:2.4.0
+chunk-EWTE5DHJ.js?v=33d4085c:12 TencentCloudLiteChat.VERSION:1.6.7
+chunk-EWTE5DHJ.js?v=33d4085c:12 TRTC[20:24:59:442] <INFO> TRTCCloud Version: 2.10.9
+trtc-cloud-js-sdk.js:3898 ******************************************************************************
+trtc-cloud-js-sdk.js:3898 *   TRTC Web SDK
+trtc-cloud-js-sdk.js:3898 *   API Document: https://web.sdk.qcloud.com/trtc/webrtc/doc/en/index.html
+trtc-cloud-js-sdk.js:3898 *   Changelog: https://web.sdk.qcloud.com/trtc/webrtc/doc/en/tutorial-01-info-changelog.html
+trtc-cloud-js-sdk.js:3898 *   Report issues: https://github.com/LiteAVSDK/TRTC_Web/issues
+trtc-cloud-js-sdk.js:3898 ******************************************************************************
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:446] <INFO> TRTC Web SDK Version: 5.15.1-beta.6
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:451] <INFO> UA: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 
+CPU core: 12, GPU: Google Inc. (Apple) ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version), minRAM: 8GB
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:451] <INFO> URL: http://localhost:5175/#/live-player?liveId=live_laoda
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:452] <DEBUG> [↑r1] bind logger parent: t1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:452] <DEBUG> [↑kpm] bind logger parent: r1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:453] <DEBUG> [↑am] bind logger parent: r1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:453] <DEBUG> [↑vm] bind logger parent: r1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:453] <DEBUG> [↑vc-s] bind logger parent: vm
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:456] <INFO> [↑t1-r1] sdpSemantics: unified-plan, netType: unknown
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:457] <DEBUG> [↑h-d] bind logger parent: r1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:457] <INFO> [↑t1] create() {"enableSEI":false,"assetsPath":"","enableVolumeControlInIOS":true,"plugins":["VideoMixer","LEBPlayer"]}
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:457] <DEBUG> [↑vmix1] bind logger parent: r1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:457] <INFO> [↑t1-r1-vmix1] created
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:457] <DEBUG> [↑LEB] bind logger parent: r1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:458] <DEBUG> [↑vp] bind logger parent: LEB
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:458] <INFO> [↑t1-r1-LEB-vp] create video-player vp
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:458] <DEBUG> [↑ap] bind logger parent: LEB
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:458] <INFO> [↑t1-r1-LEB-ap] create audio-player ap
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:460] <DEBUG> [↑pip] bind logger parent: LEB
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:460] <DEBUG> [↑ax1] bind logger parent: r1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:461] <INFO> [↑t1-r1-ax1] created id=ax1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:461] <DEBUG> [↑ap1] bind logger parent: r1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:461] <INFO> [↑t1-r1-ap1] created id=ap1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:461] <DEBUG> [↑ad1] bind logger parent: r1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:461] <INFO> [↑t1-r1-ad1] created id=ad1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:462] <DEBUG> [↑TRTCAudioDecoder] bind logger parent: r1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:462] <DEBUG> [↑dm1] bind logger parent: r1
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:462] <INFO> [↑t1-r1-dm1] created
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:463] <DEBUG> [↑r2] bind logger parent: t2
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:463] <DEBUG> [↑kpm] bind logger parent: r2
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:464] <DEBUG> [↑am] bind logger parent: r2
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:464] <DEBUG> [↑vm] bind logger parent: r2
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:464] <DEBUG> [↑vc-s] bind logger parent: vm
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:465] <INFO> [↑t2-r2] sdpSemantics: unified-plan, netType: unknown
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:465] <DEBUG> [↑h-d] bind logger parent: r2
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:465] <INFO> [↑t2] create() {}
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:465] <DEBUG> [↑ax2] bind logger parent: r2
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:465] <INFO> [↑t2-r2-ax2] created id=ax2
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:465] <DEBUG> [↑ap2] bind logger parent: r2
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:466] <INFO> [↑t2-r2-ap2] created id=ap2
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:466] <DEBUG> [↑ad2] bind logger parent: r2
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:466] <INFO> [↑t2-r2-ad2] created id=ad2
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:466] <DEBUG> [↑TRTCAudioDecoder] bind logger parent: r2
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:466] <DEBUG> [↑dm2] bind logger parent: r2
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:466] <INFO> [↑t2-r2-dm2] created
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:467] <DEBUG> [↑t1] on error
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:467] <DEBUG> [↑t1] on remote-user-enter
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:467] <DEBUG> [↑t1] on remote-user-exit
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:467] <DEBUG> [↑t1] on remote-audio-available
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:467] <DEBUG> [↑t1] on remote-audio-unavailable
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:467] <DEBUG> [↑t1] on remote-video-available
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:467] <DEBUG> [↑t1] on remote-video-unavailable
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:467] <DEBUG> [↑t1] on audio-volume
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:467] <DEBUG> [↑t1] on kicked-out
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:468] <DEBUG> [↑t1] on network-quality
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:468] <DEBUG> [↑t1] on autoplay-failed
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:468] <DEBUG> [↑t1] on sei-message
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:468] <DEBUG> [↑t1] on statistics
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:468] <DEBUG> [↑t1] on screen-share-stopped
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:468] <DEBUG> [↑t1] on publish-state-changed
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:468] <DEBUG> [↑t1] on first-video-frame
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:473] <DEBUG> [↑t1] on audio-play-state-changed
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:473] <DEBUG> [↑t1] on device-changed
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:473] <DEBUG> [↑t1] on custom-message
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:473] <DEBUG> [↑t1] on connection-state-changed
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:473] <DEBUG> [↑t1] on picture-in-picture-state-changed
+index.esm.js:3 20:24:59.474 TUIRoomEngine Web SDK Version: 3.6.0
+index.js:1 UniversalAPI.VERSION:2.4.0
+chunk-EWTE5DHJ.js?v=33d4085c:12 TencentCloudLiteChat.VERSION:1.6.7
+index.js:1 TUICore-Lite.VERSION:1.0.0
+index.js:1 TUICore.getInstance ok.
+index.js:1 TUIChatEngine-Lite.VERSION:1.0.4
+index.js:1 TUIEventManager.registerEvent eventName:loginStateChanged subKey:userLoginSuccess
+index.js:1 TUIEventManager.registerEvent eventName:loginStateChanged subKey:userLoginSuccess
+chunk-EWTE5DHJ.js?v=33d4085c:12 TRTC[20:24:59:609] <INFO> TRTCCloud Version: 2.10.1
+MixStreamPlayer.js:74 MixStreamPlayer.stop:  {userId: '', cameraStatus: 0}
+server.js:25 TUIEventManager.registerEvent eventName:loginStateChanged subKey:userLoginSuccess
+RTCStreamManager.js:93 RTCStreamManger.stop.
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:678] <INFO> UAData: macOS/15.6.1 arm/64 Google Chrome/143.0.7499.170,Chromium/143.0.7499.170,Not A(Brand/24.0.0.0
+LiveHeader.tsx:28 LiteChat[20:24:59:764] <INFO> [connect] Channel.connect isWorkerEnabled: false socketID:28198908 url:wss://1400704311w4c.my-imcloud.com/binfo?sdkappid=1400704311&instanceid=790666b59b6b253fb621b9b0bd82921c&random=0.020123382435130233&platform=7&host=mac&version=-1&sdkversion=1.6.7&compress=gzip
+LiveHeader.tsx:28 LiteChat[20:24:59:765] <DEBUG> [SyncConversationHandler.init] 
+LiveHeader.tsx:28 LiteChat[20:24:59:765] <INFO> [networkStatusChange] Channel.networkStatusChange {"isNetworkOnline":true,"networkType":"online"}
+LiveHeader.tsx:28 LiteChat[20:24:59:766] <INFO> [sdkConstruct] instanceID:790666b59b6b253fb621b9b0bd82921c SDKAppID:1400704311 platform:mac isIOSWebView:false workerAvailable:true UserAgent:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+LiveHeader.tsx:28 LiteChat[20:24:59:766] <DEBUG> [ConversationAction.init] 
+LiveHeader.tsx:28 LiteChat[20:24:59:766] <DEBUG> [ReceiveMessageOptions.init] 
+LiveHeader.tsx:28 LiteChat[20:24:59:766] <DEBUG> [ConversationDataHandler.init] 
+LiveHeader.tsx:28 LiteChat[20:24:59:766] <DEBUG> [GroupAction.init] 
+LiveHeader.tsx:28 LiteChat[20:24:59:766] <DEBUG> [GroupMember.init] 
+LiveHeader.tsx:28 LiteChat[20:24:59:767] <DEBUG> [GroupApplication.init] 
+LiveHeader.tsx:28 LiteChat[20:24:59:767] <DEBUG> [GroupAttribute.init] 
+LiveHeader.tsx:28 LiteChat[20:24:59:767] <DEBUG> [GroupNotificationHandler.init] 
+LiveHeader.tsx:28 LiteChat[20:24:59:767] <DEBUG> [AVChatRoomHandler.init] 
+LiveHeader.tsx:28 LiteChat[20:24:59:767] <DEBUG> [AVChatRoomAction.init] 
+LiveHeader.tsx:28 LiteChat[20:24:59:767] <DEBUG> [LiveHandler.init] 
+LiveHeader.tsx:28 LiteChat[20:24:59:767] <DEBUG> [friend install] 
+LiveHeader.tsx:28 LiteChat[20:24:59:767] <DEBUG> [login] login start params: [{"userID":"951265311","userSig":"eJwtzF0LgjAYhuH-stNC3m1*TKGDDkKiIUoedRZt2jv7WFNKiP57Mj18rhueL6nlMXhrRzLCAiBrv1Hpx4ANek4jyuKIU7rEXnVna1GRjIYACYRTmsuAdz1pEotUMB7DrHq06LwzAYv12E7P6nTbW3MBd0haXr54lRd6K8va7K6ffCyMUavqqaTthNiQ3x-gizEI"}]
+deprecations.ts:9 ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+warnOnce @ deprecations.ts:9
+logDeprecation @ deprecations.ts:14
+logV6DeprecationWarnings @ deprecations.ts:26
+(anonymous) @ index.tsx:721
+commitHookEffectListMount @ react-dom.development.js:23189
+commitPassiveMountOnFiber @ react-dom.development.js:24965
+commitPassiveMountEffects_complete @ react-dom.development.js:24930
+commitPassiveMountEffects_begin @ react-dom.development.js:24917
+commitPassiveMountEffects @ react-dom.development.js:24905
+flushPassiveEffectsImpl @ react-dom.development.js:27078
+flushPassiveEffects @ react-dom.development.js:27023
+performSyncWorkOnRoot @ react-dom.development.js:26115
+flushSyncCallbacks @ react-dom.development.js:12042
+commitRootImpl @ react-dom.development.js:26998
+commitRoot @ react-dom.development.js:26721
+finishConcurrentRender @ react-dom.development.js:26020
+performConcurrentWorkOnRoot @ react-dom.development.js:25848
+workLoop @ scheduler.development.js:266
+flushWork @ scheduler.development.js:239
+performWorkUntilDeadline @ scheduler.development.js:533
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:807] <DEBUG> [↑t1] emit device-changed [{"type":"speaker","action":"active","device":{"kind":"audiooutput","deviceId":"default","groupId":"49ce2aaeccf4caa2d63396360fc11776120c49813a713c77dd62c37d5c073e31","label":"默认 - 外置耳机 (Built-in)"}}]
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:807] <DEBUG> [↑t2] emit device-changed [{"type":"speaker","action":"active","device":{"kind":"audiooutput","deviceId":"default","groupId":"49ce2aaeccf4caa2d63396360fc11776120c49813a713c77dd62c37d5c073e31","label":"默认 - 外置耳机 (Built-in)"}}]
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:833] <INFO> worklet addModule success
+index.esm.js:3 20:24:59.847 TUIRoomEngineWASM ready!
+VM3224:5 [tuikit engine wasm] [room_pipeline.cc:43] pipeline v2 init
+VM3234:7 TRTC[20:24:59:852] <DEBUG> [trtcCloud] callExperimentalAPI params ["{\"api\":\"enablePreloadVideoDecoder\",\"params\":{\"enable\":true}}\n"] object
+VM3234:7 TRTC[20:24:59:852] <INFO> [↑tc1] trtcCloud.callExperimentalAPI {"api":"enablePreloadVideoDecoder","params":{"enable":true}}
+
+VM3234:7 TRTC[20:24:59:853] <DEBUG> [trtcCloud] callExperimentalAPI params ["{\"api\":\"checkDuplicateEnterRoom\",\"params\":{\"check\":1}}\n"] object
+VM3234:7 TRTC[20:24:59:853] <INFO> [↑tc1] trtcCloud.callExperimentalAPI {"api":"checkDuplicateEnterRoom","params":{"check":1}}
+
+VM3234:7 TRTC[20:24:59:853] <DEBUG> [trtcCloud] callExperimentalAPI params ["{\"api\":\"setViewBackgroundColor\",\"params\":{\"backgroundColor\":0}}\n"] object
+VM3234:7 TRTC[20:24:59:853] <INFO> [↑tc1] trtcCloud.callExperimentalAPI {"api":"setViewBackgroundColor","params":{"backgroundColor":0}}
+
+VM3224:5 [tuikit engine wasm] [extension_center.cc:61] make extension: UnlimitedRoomExtension
+VM3224:5 [tuikit engine wasm] [seat_layout_handler.cc:1099] |SynchronizeSeatLayoutTemplate|ignore, not log-in
+VM3224:5 [tuikit engine wasm] [room_pipeline.cc:188] setClient
+dataReport.js:71 TIM instance is not available
+(anonymous) @ dataReport.js:71
+(anonymous) @ dataReport.js:45
+executePendingTasks @ dataReport.js:43
+(anonymous) @ dataReport.js:39
+i3.emit @ index.esm.js:3
+setModule @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+C2 @ index.esm.js:1
+Promise.then
+o3 @ index.esm.js:1
+(anonymous) @ index.esm.js:1
+Y @ index.esm.js:1
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+trtc-cloud-js-sdk.js:6426 static trtcCloud.callExperimentalAPI {"api":"enableSEI","params":{"enable":true}}
+VM3224:5 [tuikit engine wasm] [room_pipeline.cc:188] setClient
+VM3224:5 [tuikit engine wasm] [extension_center.cc:61] make extension: DeviceManagerExtension
+VM3224:5 [tuikit engine wasm] [extension_center.cc:61] make extension: TUILiveListExtension
+VM3224:5 [tuikit engine wasm] [live_list_extension.cc:41] live list extension init
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:858] <INFO> [↑roomEngine2] listen for event: onRoomDismissed
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:858] <INFO> [↑roomEngine2] listen for event: onKickedOutOfRoom
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:858] <INFO> [↑roomEngine2] listen for event: onKickedOffLine
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:858] <INFO> [↑roomEngine2] listen for event: onRoomSeatModeChanged
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:858] <INFO> [↑roomEngine2] liveLayoutManager listen for event: onSeatLayoutChanged
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:858] <INFO> [↑roomEngine2] liveListManager listen for event: onLiveInfoChanged
+VM3224:5 [tuikit engine wasm] [extension_center.cc:61] make extension: LiveGiftExtension
+index.esm.js:3 20:24:59.859 liveGiftManager listen for event: onReceiveGiftMessage
+index.esm.js:3 20:24:59.859 liveGiftManager listen for event: onGiftCountChanged
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:860] <INFO> [↑roomEngine2] listen for event: onUserVideoStateChanged
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:860] <INFO> [↑roomEngine2] listen for event: onSeatListChanged
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:860] <INFO> [↑roomEngine2] liveLayoutManager listen for event: onSeatLayoutChanged
+index.esm.js:3 20:24:59.861 listen for event: onRemoteUserEnterRoom
+index.esm.js:3 20:24:59.861 listen for event: onRemoteUserLeaveRoom
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:861] <INFO> [↑roomEngine2] listen for event: onUserInfoChanged
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:861] <INFO> [↑roomEngine2] listen for event: onKickedOutOfRoom
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:861] <INFO> [↑roomEngine2] listen for event: onSendMessageForUserDisableChanged
+index.esm.js:3 20:24:59.861 listen for event: onRoomUserCountChanged
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:862] <INFO> [↑tc1] trtcCloud.enableAudioVolumeEvaluation with params:  200
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:863] <INFO> [↑roomEngine2] listen for event: onUserScreenCaptureStopped
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:864] <INFO> [↑roomEngine2] listen for event: onUserAudioStateChanged
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:864] <INFO> [↑roomEngine2] listen for event: onUserVideoStateChanged
+index.esm.js:3 20:24:59.864 liveGiftManager listen for event: onReceiveLikesMessage
+useRoomEngine.js:8 static trtcCloud.callExperimentalAPI {"api":"enableSEI","params":{"enable":true}}
+VM3224:5 [tuikit engine wasm] [room_pipeline.cc:188] setClient
+LiveListState.js:397 TRTC[20:24:59:865] <INFO> [↑roomEngine3] listen for event: onRoomDismissed
+LiveListState.js:397 TRTC[20:24:59:866] <INFO> [↑roomEngine3] listen for event: onKickedOutOfRoom
+LiveListState.js:397 TRTC[20:24:59:866] <INFO> [↑roomEngine3] listen for event: onKickedOffLine
+LiveListState.js:397 TRTC[20:24:59:866] <INFO> [↑roomEngine3] listen for event: onRoomSeatModeChanged
+LiveListState.js:401 TRTC[20:24:59:866] <INFO> [↑roomEngine2] liveLayoutManager listen for event: onSeatLayoutChanged
+LiveListState.js:406 TRTC[20:24:59:866] <INFO> [↑roomEngine2] liveListManager listen for event: onLiveInfoChanged
+LiveGiftState.js:92 20:24:59.867 liveGiftManager listen for event: onReceiveGiftMessage
+LiveGiftState.js:93 20:24:59.867 liveGiftManager listen for event: onGiftCountChanged
+App.tsx:13 20:24:59.867 TUIRoomEngine.callExperimentalAPI {"api":"setCurrentLanguage","params":{"language":"en"}}
+0049cb3e:0x47473 20:24:59.868 TUIRoomEngine.callExperimentalAPI success.
+index.esm.js:3 20:24:59.868 listen for event: onRemoteUserEnterRoom
+index.esm.js:3 20:24:59.868 listen for event: onRemoteUserLeaveRoom
+LivePlayer.tsx:183 TRTC[20:24:59:868] <INFO> [↑roomEngine2] listen for event: onAutoPlayFailed
+LivePlayer.tsx:183 TRTC[20:24:59:868] <INFO> [↑tc1] trtcCloud.callExperimentalAPI {"api":"enableAutoPlayDialog","params":{"enable":0}}
+LivePlayer.tsx:184 TRTC[20:24:59:868] <INFO> [↑roomEngine2] listen for event: onUserVideoStateChanged
+App.tsx:13 20:24:59.869 TUIRoomEngine.callExperimentalAPI {"api":"setCurrentLanguage","params":{"language":"en"}}
+0049cb3e:0x47473 20:24:59.869 TUIRoomEngine.callExperimentalAPI success.
+index.esm.js:3 20:24:59.869 TUIRoomEngine.login with options:  {"sdkAppId":1400704311,"userId":"951265311","userSig":"eJwtzF0LgjAYhuH-stNC3m1*TKGDDkKiIUoedRZt2jv7WFNKiP57Mj18rhueL6nlMXhrRzLCAiBrv1Hpx4ANek4jyuKIU7rEXnVna1GRjIYACYRTmsuAdz1pEotUMB7DrHq06LwzAYv12E7P6nTbW3MBd0haXr54lRd6K8va7K6ffCyMUavqqaTthNiQ3x-gizEI","tim":{"_workflowManager":{"_handlers":{},"_activeWorkflows":{},"_stepStartTimes":{},"_logHandlers":{}},"_pluginManager":{"_builtInPlugins":{},"_externalPlugins":{}}}}
+VM3224:5 [tuikit engine wasm] [room_engine_wasm.cc:51] jS call WASM Login, [sdk_app_id:1400704311, user_id:951265311, user_sig:eJwtzF0LgjAYhuH-stNC3m1*TKGDDkKiIUoedRZt2jv7WFNKiP57Mj18rhueL6nlMXhrRzLCAiBrv1Hpx4ANek4jyuKIU7rEXnVna1GRjIYACYRTmsuAdz1pEotUMB7DrHq06LwzAYv12E7P6nTbW3MBd0haXr54lRd6K8va7K6ffCyMUavqqaTthNiQ3x-gizEI]
+VM3224:5 [tuikit engine wasm] [account_manager.cc:46] |Login|login, [user_id: 951265311, tuikit engine version:3.6.2.76]
+VM3224:5 [tuikit engine wasm] [account_manager.cc:367] im actual_version: 1.6.7, expected_version: 2.27.0
+VM3224:5 [tuikit engine wasm] [account_manager.cc:370] trtc actual_version: 2.10.9, expected_version: 1.0.9
+VM3224:5 [tuikit engine wasm] [account_manager.cc:203] loginIM, [user_id: 951265311]
+VM3234:7 TRTC[20:24:59:870] <DEBUG> [↑roomEngine3] [tim] login with params {"sdkAppId":1400704311,"testEnv":false,"userId":"951265311","userSig":"eJwtzF0LgjAYhuH-stNC3m1*TKGDDkKiIUoedRZt2jv7WFNKiP57Mj18rhueL6nlMXhrRzLCAiBrv1Hpx4ANek4jyuKIU7rEXnVna1GRjIYACYRTmsuAdz1pEotUMB7DrHq06LwzAYv12E7P6nTbW3MBd0haXr54lRd6K8va7K6ffCyMUavqqaTthNiQ3x-gizEI"}
+VM3234:7 TRTC[20:24:59:870] <DEBUG> [↑roomEngine3] [tim] login with params 1400704311 951265311
+VM3234:7 TRTC[20:24:59:871] <DEBUG> [tim] chat.login with userId:  951265311
+VM3234:7 LiteChat[20:24:59:871] <DEBUG> [login] login start params: [{"userID":"951265311","userSig":"eJwtzF0LgjAYhuH-stNC3m1*TKGDDkKiIUoedRZt2jv7WFNKiP57Mj18rhueL6nlMXhrRzLCAiBrv1Hpx4ANek4jyuKIU7rEXnVna1GRjIYACYRTmsuAdz1pEotUMB7DrHq06LwzAYv12E7P6nTbW3MBd0haXr54lRd6K8va7K6ffCyMUavqqaTthNiQ3x-gizEI"}]
+VM3234:7 Qs: login failed. error: {"message": 重复登录, "code": 2025} 
+    at Si.<anonymous> (basic.js:1:156830)
+    at Generator.next (<anonymous>)
+    at basic.js:1:6232
+    at new Promise (<anonymous>)
+    at de (basic.js:1:5980)
+    at Si.login (basic.js:1:156030)
+    at _apiMap.<computed>._apiHandlersMap.<computed>.length._apiMap.<computed> [as login] (basic.js:1:152644)
+    at A3.<anonymous> (index.esm.js:3:1733931)
+    at Generator.<anonymous> (index.esm.js:3:1068)
+    at Generator.next (index.esm.js:3:1898)
+(anonymous) @ basic.js:1
+(anonymous) @ basic.js:1
+de @ basic.js:1
+login @ basic.js:1
+_apiMap.<computed>._apiHandlersMap.<computed>.length._apiMap.<computed> @ basic.js:1
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+bI2 @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+bI2 @ index.esm.js:3
+value @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+bI2 @ index.esm.js:3
+value @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+bI2 @ index.esm.js:3
+value @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+bI2 @ index.esm.js:3
+value @ index.esm.js:3
+methodCaller_void_$std$$string_std$$string_emscripten$$val$ @ VM3234:7
+g @ index.esm.js:3
+$func401 @ 0049cb3e:0xcee0
+$func3930 @ 0049cb3e:0x8ea20
+$func3679 @ 0049cb3e:0x8429f
+$func5366 @ 0049cb3e:0xd163d
+$func5367 @ 0049cb3e:0xd16e3
+TUIRoomEngineWASM$login @ VM3128:12
+(anonymous) @ index.esm.js:3
+JSCallNativeFunctionPromise @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+C2 @ index.esm.js:1
+Promise.then
+o3 @ index.esm.js:1
+(anonymous) @ index.esm.js:1
+Y @ index.esm.js:1
+login @ index.esm.js:3
+g2 @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+B2.value @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:1
+Y @ index.esm.js:1
+Q2.value @ index.esm.js:3
+login @ server.js:62
+ensureLogin @ LiveListState.js:85
+joinLive @ LiveListState.js:155
+(anonymous) @ LivePlayer.tsx:56
+(anonymous) @ LivePlayer.tsx:79
+Promise.then
+(anonymous) @ LivePlayer.tsx:79
+commitHookEffectListMount @ react-dom.development.js:23189
+commitPassiveMountOnFiber @ react-dom.development.js:24965
+commitPassiveMountEffects_complete @ react-dom.development.js:24930
+commitPassiveMountEffects_begin @ react-dom.development.js:24917
+commitPassiveMountEffects @ react-dom.development.js:24905
+flushPassiveEffectsImpl @ react-dom.development.js:27078
+flushPassiveEffects @ react-dom.development.js:27023
+performSyncWorkOnRoot @ react-dom.development.js:26115
+flushSyncCallbacks @ react-dom.development.js:12042
+commitRootImpl @ react-dom.development.js:26998
+commitRoot @ react-dom.development.js:26721
+finishConcurrentRender @ react-dom.development.js:26020
+performConcurrentWorkOnRoot @ react-dom.development.js:25848
+workLoop @ scheduler.development.js:266
+flushWork @ scheduler.development.js:239
+performWorkUntilDeadline @ scheduler.development.js:533
+index.esm.js:3 20:24:59.873 [trtcCloud] callExperimentalAPI success
+index.esm.js:3 20:24:59.873 [trtcCloud] callExperimentalAPI success
+index.esm.js:3 20:24:59.873 [trtcCloud] callExperimentalAPI success
+VM3234:7 LiteChat[20:24:59:874] <ERROR> [login] login fail 重复登录)
+_log @ basic.js:1
+error @ basic.js:1
+(anonymous) @ basic.js:1
+Promise.catch
+_handleAsyncResult @ basic.js:1
+_apiMap.<computed>._apiHandlersMap.<computed>.length._apiMap.<computed> @ basic.js:1
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+bI2 @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+bI2 @ index.esm.js:3
+value @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+bI2 @ index.esm.js:3
+value @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+bI2 @ index.esm.js:3
+value @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+bI2 @ index.esm.js:3
+value @ index.esm.js:3
+methodCaller_void_$std$$string_std$$string_emscripten$$val$ @ VM3234:7
+g @ index.esm.js:3
+$func401 @ 0049cb3e:0xcee0
+$func3930 @ 0049cb3e:0x8ea20
+$func3679 @ 0049cb3e:0x8429f
+$func5366 @ 0049cb3e:0xd163d
+$func5367 @ 0049cb3e:0xd16e3
+TUIRoomEngineWASM$login @ VM3128:12
+(anonymous) @ index.esm.js:3
+JSCallNativeFunctionPromise @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+C2 @ index.esm.js:1
+Promise.then
+o3 @ index.esm.js:1
+(anonymous) @ index.esm.js:1
+Y @ index.esm.js:1
+login @ index.esm.js:3
+g2 @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+B2.value @ index.esm.js:3
+(anonymous) @ index.esm.js:3
+(anonymous) @ index.esm.js:1
+Y @ index.esm.js:1
+Q2.value @ index.esm.js:3
+login @ server.js:62
+ensureLogin @ LiveListState.js:85
+joinLive @ LiveListState.js:155
+(anonymous) @ LivePlayer.tsx:56
+(anonymous) @ LivePlayer.tsx:79
+Promise.then
+(anonymous) @ LivePlayer.tsx:79
+commitHookEffectListMount @ react-dom.development.js:23189
+commitPassiveMountOnFiber @ react-dom.development.js:24965
+commitPassiveMountEffects_complete @ react-dom.development.js:24930
+commitPassiveMountEffects_begin @ react-dom.development.js:24917
+commitPassiveMountEffects @ react-dom.development.js:24905
+flushPassiveEffectsImpl @ react-dom.development.js:27078
+flushPassiveEffects @ react-dom.development.js:27023
+performSyncWorkOnRoot @ react-dom.development.js:26115
+flushSyncCallbacks @ react-dom.development.js:12042
+commitRootImpl @ react-dom.development.js:26998
+commitRoot @ react-dom.development.js:26721
+finishConcurrentRender @ react-dom.development.js:26020
+performConcurrentWorkOnRoot @ react-dom.development.js:25848
+workLoop @ scheduler.development.js:266
+flushWork @ scheduler.development.js:239
+performWorkUntilDeadline @ scheduler.development.js:533
+trtc-cloud-js-sdk.js:3898 TRTC[20:24:59:874] <DEBUG> [tim] chat.login error:  {"code":2025,"errorCode":2025,"errorMessage":"重复登录","message":"login failed. error: {\"message\": 重复登录, \"code\": 2025} ","data":""} 2025
+basic.js:1 LiteChat[20:25:0:317] <INFO> [onConnect] Channel.onConnect cost:553 ms. socketID:28198908 res:{"type":"OPEN","data":{"type":"open","timeStamp":418.30000001192093}}
+basic.js:1 LiteChat[20:25:0:317] <DEBUG> [_checkPendingRequestsAndResend]  reConnectFlag:false promiseMap.size:1
+basic.js:1 LiteChat[20:25:0:318] <DEBUG> [Channel._resetReconnectDelay] 
+basic.js:1 LiteChat[20:25:0:420] <DEBUG> [executeWorkflow] [Workflow sync-server-info-after-login] Started execution at 2026-01-21T12:25:00.420Z
+basic.js:1 LiteChat[20:25:0:420] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step commercial-config-update started at 2026-01-21T12:25:00.420Z
+basic.js:1 LiteChat[20:25:0:421] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step cloud-config-sync started at 2026-01-21T12:25:00.421Z
+basic.js:1 LiteChat[20:25:0:421] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step user-profile-sync started at 2026-01-21T12:25:00.421Z
+basic.js:1 LiteChat[20:25:0:422] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step unread-message-sync started at 2026-01-21T12:25:00.422Z
+basic.js:1 LiteChat[20:25:0:422] <DEBUG> [_fetchUnreadDBMessage] unread-message-synchronizer._fetchUnreadDBMessage options:{"cookie":"","syncFlag":0,"syncTriggerEvent":0}
+basic.js:1 LiteChat[20:25:0:422] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step friend-and-blacklist-sync started at 2026-01-21T12:25:00.422Z
+basic.js:1 LiteChat[20:25:0:422] <DEBUG> [friend syncBlacklistFromServer] 
+basic.js:1 LiteChat[20:25:0:423] <DEBUG> [syncFriendListFromServer] friend syncFriendListFromServer
+basic.js:1 LiteChat[20:25:0:424] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step group-list-sync started at 2026-01-21T12:25:00.424Z
+basic.js:1 LiteChat[20:25:0:424] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step conversation-list-sync started at 2026-01-21T12:25:00.424Z
+basic.js:1 LiteChat[20:25:0:424] <DEBUG> [_syncConversationList] start
+basic.js:1 LiteChat[20:25:0:424] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step conversation-group-list-sync started at 2026-01-21T12:25:00.424Z
+basic.js:1 LiteChat[20:25:0:425] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step quality-report started at 2026-01-21T12:25:00.425Z
+basic.js:1 LiteChat[20:25:0:425] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step friend-and-blacklist-sync completed successfully at 2026-01-21T12:25:00.425Z (3ms)
+basic.js:1 LiteChat[20:25:0:426] <INFO> [login] login success 1 socketID:28198908 instanceID:241678361 customStatus:undefined href: http://localhost:5175/#/live-player?liveId=live_laoda appId: undefined
+index.js:1 TUIEventManager.notifyEvent eventName:loginStateChanged subKey:userLoginSuccess 
+index.js:1 TUIChatEngine.resetStore ok.
+basic.js:1 LiteChat[20:25:0:429] <DEBUG> [getConversationList] getConversationList start params: []
+basic.js:1 LiteChat[20:25:0:429] <DEBUG> [getGroupList] getGroupList start params: []
+basic.js:1 LiteChat[20:25:0:430] <DEBUG> [getGroupList] GetGroupList.getGroupList pagingStatus:notStart
+basic.js:1 LiteChat[20:25:0:430] <DEBUG> [getFriendListFromCache] friend getFriendListFromCache, data:[]
+basic.js:1 LiteChat[20:25:0:430] <DEBUG> [friend getFriendGroupListFromCache, data:[]] 
+basic.js:1 LiteChat[20:25:0:430] <DEBUG> [getFriendApplicationListFromCache] friend getFriendApplicationListFromCache friendApplicationList:[]
+index.js:1 TUIChatEngine.initService ok.
+index.js:1 TUIChatEngine.login ok, from TUICore.
+basic.js:1 LiteChat[20:25:0:430] <DEBUG> [getMyProfile] getMyProfile start params: []
+basic.js:1 LiteChat[20:25:0:431] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 32] 
+basic.js:1 LiteChat[20:25:0:431] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:32 key:000000020 ret:true
+basic.js:1 LiteChat[20:25:0:431] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 281474976710656] 
+basic.js:1 LiteChat[20:25:0:431] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:281474976710656 key:1000000000000 ret:true
+basic.js:1 LiteChat[20:25:0:431] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 128] 
+basic.js:1 LiteChat[20:25:0:431] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:128 key:000000080 ret:true
+basic.js:1 LiteChat[20:25:0:431] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 1099511627776] 
+basic.js:1 LiteChat[20:25:0:431] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:1099511627776 key:10000000000 ret:false
+basic.js:1 LiteChat[20:25:0:431] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 274877906944] 
+basic.js:1 LiteChat[20:25:0:431] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:274877906944 key:4000000000 ret:true
+basic.js:1 LiteChat[20:25:0:431] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 549755813888] 
+basic.js:1 LiteChat[20:25:0:431] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:549755813888 key:8000000000 ret:true
+trtc-cloud-js-sdk.js:3898 TRTC[20:25:00:432] <DEBUG> onTIMReadyStateUpdate event: sdkStateReady
+basic.js:1 LiteChat[20:25:0:432] <INFO> [getConversationList] getConversationList success  
+basic.js:1 LiteChat[20:25:0:432] <DEBUG> [getUserProfile] getUserProfile start params: [{"userIDList":["951265311"]}]
+index.js:1 TUIConversationService.init, getConversationList count:0 isSyncCompleted:false
+index.js:1 TUIUserProfileHandler.init, getBlacklist count:0
+index.js:1 TUIFriendService.init, getFriendList count:0
+index.js:1 TUIFriendService.init, getFriendGroupList count:0
+basic.js:1 LiteChat[20:25:0:433] <DEBUG> [callExperimentalAPI.getServerConfig start params: "enable_webrtc_leb"] 
+VM3224:5 [tuikit engine wasm] [account_manager.cc:216] onLoginIM, [error_code: 0, error_message: success, user_id: 951265311]
+VM3224:5 [tuikit engine wasm] [account_manager.cc:219] login success.
+VM3224:5 [tuikit engine wasm] [account_manager.cc:77] onLoginSuccess, [user_id: 951265311]
+VM3224:5 [tuikit engine wasm] [account_manager.cc:274] updateLoginUserFromIM, [user_id: 951265311]
+VM3234:7 TRTC[20:25:00:434] <DEBUG> [↑roomEngine3] [tim] getUserProfile with params {"userIDList":["951265311"]}
+VM3234:7 LiteChat[20:25:0:434] <DEBUG> [getUserProfile] getUserProfile start params: [{"userIDList":["951265311"]}]
+VM3224:5 [tuikit engine wasm] [command_frequency_checker.cc:38] |SynchronizeCommandFrequencyLimitConfig|synchronize command frequency limit
+VM3234:7 LiteChat[20:25:0:435] <DEBUG> [callExperimentalAPI.getServerConfig start params: "room_server_config"] 
+VM3224:5 [tuikit engine wasm] [sso_channel.cc:89] |Init|init success
+VM3224:5 [tuikit engine wasm] [config_center.cc:151] request cloud config
+VM3234:7 LiteChat[20:25:0:435] <DEBUG> [callExperimentalAPI.getServerConfig start params: "room_server_config"] 
+VM3224:5 [tuikit engine wasm] [account_manager.cc:99] synchronize, value:18446744073709551615
+VM3234:7 LiteChat[20:25:0:436] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 65536] 
+VM3234:7 LiteChat[20:25:0:436] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:65536 key:000010000 ret:true
+VM3234:7 LiteChat[20:25:0:436] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 131072] 
+VM3234:7 LiteChat[20:25:0:436] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:131072 key:000020000 ret:true
+VM3234:7 LiteChat[20:25:0:436] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 262144] 
+VM3234:7 LiteChat[20:25:0:436] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:262144 key:000040000 ret:true
+VM3234:7 LiteChat[20:25:0:436] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 524288] 
+VM3234:7 LiteChat[20:25:0:436] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:524288 key:000080000 ret:true
+VM3234:7 LiteChat[20:25:0:436] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 1048576] 
+VM3234:7 LiteChat[20:25:0:436] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:1048576 key:000100000 ret:true
+VM3234:7 LiteChat[20:25:0:437] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 2097152] 
+VM3234:7 LiteChat[20:25:0:437] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:2097152 key:000200000 ret:true
+VM3234:7 LiteChat[20:25:0:437] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 4194304] 
+VM3234:7 LiteChat[20:25:0:437] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:4194304 key:000400000 ret:true
+VM3234:7 LiteChat[20:25:0:437] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 8388608] 
+VM3234:7 LiteChat[20:25:0:437] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:8388608 key:000800000 ret:false
+VM3234:7 LiteChat[20:25:0:437] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 16777216] 
+VM3234:7 LiteChat[20:25:0:437] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:16777216 key:001000000 ret:false
+VM3234:7 LiteChat[20:25:0:437] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 33554432] 
+VM3234:7 LiteChat[20:25:0:437] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:33554432 key:002000000 ret:false
+VM3234:7 LiteChat[20:25:0:437] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 67108864] 
+VM3234:7 LiteChat[20:25:0:438] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:67108864 key:004000000 ret:false
+VM3234:7 LiteChat[20:25:0:438] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 134217728] 
+VM3234:7 LiteChat[20:25:0:438] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:134217728 key:008000000 ret:false
+VM3234:7 LiteChat[20:25:0:438] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 268435456] 
+VM3234:7 LiteChat[20:25:0:438] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:268435456 key:010000000 ret:false
+VM3234:7 LiteChat[20:25:0:438] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 536870912] 
+VM3234:7 LiteChat[20:25:0:438] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:536870912 key:020000000 ret:false
+VM3234:7 LiteChat[20:25:0:438] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 1073741824] 
+VM3234:7 LiteChat[20:25:0:438] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:1073741824 key:040000000 ret:false
+VM3234:7 LiteChat[20:25:0:438] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 2147483648] 
+VM3234:7 LiteChat[20:25:0:438] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:2147483648 key:080000000 ret:false
+VM3224:5 [tuikit engine wasm] [im_controller_wasm.cc:249] getLoginUserId: 951265311
+VM3224:5 [tuikit engine wasm] [seat_layout_handler.cc:1106] |SynchronizeSeatLayoutTemplate|retry_count:3
+VM3234:7 LiteChat[20:25:0:441] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {},\n   \"Head\" : {\n      \"Command\" : \"live_engine_srv.get_mix_template\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"live_engine_srv.get_mix_template"}] 
+VM3224:5 [tuikit engine wasm] [command_frequency_checker.cc:56] |OnSynchronizeCommandFrequencyLimitConfig|error_code:0, error_message:success, limit:null
+
+VM3224:5 [tuikit engine wasm] [config_center.cc:170] |OnRequestCloudConfig|error_code:0, error_message:success, cloud config:null
+
+VM3224:5 [tuikit engine wasm] [account_manager.cc:126] async synchronize, value:18446744073709551615
+0049cb3e:0x47473 20:25:00.443 TUIRoomEngine.login success.
+index.esm.js:3 20:25:00.444 TUIRoomEngine.login with options:  {"sdkAppId":1400704311,"userId":"951265311","userSig":"eJwtzF0LgjAYhuH-stNC3m1*TKGDDkKiIUoedRZt2jv7WFNKiP57Mj18rhueL6nlMXhrRzLCAiBrv1Hpx4ANek4jyuKIU7rEXnVna1GRjIYACYRTmsuAdz1pEotUMB7DrHq06LwzAYv12E7P6nTbW3MBd0haXr54lRd6K8va7K6ffCyMUavqqaTthNiQ3x-gizEI","tim":{"_workflowManager":{"_handlers":{},"_activeWorkflows":{},"_stepStartTimes":{},"_logHandlers":{}},"_pluginManager":{"_builtInPlugins":{},"_externalPlugins":{}}}}
+VM3224:5 [tuikit engine wasm] [room_engine_wasm.cc:51] jS call WASM Login, [sdk_app_id:1400704311, user_id:951265311, user_sig:eJwtzF0LgjAYhuH-stNC3m1*TKGDDkKiIUoedRZt2jv7WFNKiP57Mj18rhueL6nlMXhrRzLCAiBrv1Hpx4ANek4jyuKIU7rEXnVna1GRjIYACYRTmsuAdz1pEotUMB7DrHq06LwzAYv12E7P6nTbW3MBd0haXr54lRd6K8va7K6ffCyMUavqqaTthNiQ3x-gizEI]
+VM3224:5 [tuikit engine wasm] [account_manager.cc:46] |Login|login, [user_id: 951265311, tuikit engine version:3.6.2.76]
+VM3224:5 [tuikit engine wasm] [account_manager.cc:367] im actual_version: 1.6.7, expected_version: 2.27.0
+VM3224:5 [tuikit engine wasm] [account_manager.cc:370] trtc actual_version: 2.10.9, expected_version: 1.0.9
+VM3224:5 [tuikit engine wasm] [account_manager.cc:203] loginIM, [user_id: 951265311]
+VM3224:5 [tuikit engine wasm] [account_manager.cc:216] onLoginIM, [error_code: 0, error_message: has login, user_id: 951265311]
+VM3224:5 [tuikit engine wasm] [account_manager.cc:219] login success.
+VM3224:5 [tuikit engine wasm] [account_manager.cc:77] onLoginSuccess, [user_id: 951265311]
+VM3224:5 [tuikit engine wasm] [account_manager.cc:274] updateLoginUserFromIM, [user_id: 951265311]
+VM3234:7 TRTC[20:25:00:445] <DEBUG> [↑roomEngine3] [tim] getUserProfile with params {"userIDList":["951265311"]}
+VM3234:7 LiteChat[20:25:0:445] <DEBUG> [getUserProfile] getUserProfile start params: [{"userIDList":["951265311"]}]
+VM3224:5 [tuikit engine wasm] [sso_channel.cc:81] |Init|has inited
+VM3224:5 [tuikit engine wasm] [config_center.cc:151] request cloud config
+VM3234:7 LiteChat[20:25:0:446] <DEBUG> [callExperimentalAPI.getServerConfig start params: "room_server_config"] 
+VM3224:5 [tuikit engine wasm] [account_manager.cc:99] synchronize, value:18446744073709551615
+VM3234:7 LiteChat[20:25:0:446] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 65536] 
+VM3234:7 LiteChat[20:25:0:446] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:65536 key:000010000 ret:true
+VM3234:7 LiteChat[20:25:0:447] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 131072] 
+VM3234:7 LiteChat[20:25:0:447] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:131072 key:000020000 ret:true
+VM3234:7 LiteChat[20:25:0:447] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 262144] 
+VM3234:7 LiteChat[20:25:0:447] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:262144 key:000040000 ret:true
+VM3234:7 LiteChat[20:25:0:447] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 524288] 
+VM3234:7 LiteChat[20:25:0:447] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:524288 key:000080000 ret:true
+VM3234:7 LiteChat[20:25:0:447] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 1048576] 
+VM3234:7 LiteChat[20:25:0:447] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:1048576 key:000100000 ret:true
+VM3234:7 LiteChat[20:25:0:448] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 2097152] 
+VM3234:7 LiteChat[20:25:0:448] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:2097152 key:000200000 ret:true
+VM3234:7 LiteChat[20:25:0:448] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 4194304] 
+VM3234:7 LiteChat[20:25:0:448] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:4194304 key:000400000 ret:true
+VM3234:7 LiteChat[20:25:0:448] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 8388608] 
+VM3234:7 LiteChat[20:25:0:448] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:8388608 key:000800000 ret:false
+VM3234:7 LiteChat[20:25:0:448] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 16777216] 
+VM3234:7 LiteChat[20:25:0:448] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:16777216 key:001000000 ret:false
+VM3234:7 LiteChat[20:25:0:448] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 33554432] 
+VM3234:7 LiteChat[20:25:0:449] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:33554432 key:002000000 ret:false
+VM3234:7 LiteChat[20:25:0:449] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 67108864] 
+VM3234:7 LiteChat[20:25:0:449] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:67108864 key:004000000 ret:false
+VM3234:7 LiteChat[20:25:0:449] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 134217728] 
+VM3234:7 LiteChat[20:25:0:449] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:134217728 key:008000000 ret:false
+VM3234:7 LiteChat[20:25:0:449] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 268435456] 
+VM3234:7 LiteChat[20:25:0:449] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:268435456 key:010000000 ret:false
+VM3234:7 LiteChat[20:25:0:449] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 536870912] 
+VM3234:7 LiteChat[20:25:0:449] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:536870912 key:020000000 ret:false
+VM3234:7 LiteChat[20:25:0:450] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 1073741824] 
+VM3234:7 LiteChat[20:25:0:450] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:1073741824 key:040000000 ret:false
+VM3234:7 LiteChat[20:25:0:450] <DEBUG> [callExperimentalAPI.isCommercialAbilityEnabled start params: 2147483648] 
+VM3234:7 LiteChat[20:25:0:450] <DEBUG> [isFeatureEnabled] CommercialConfig.isFeatureEnabled decimalNumber:2147483648 key:080000000 ret:false
+VM3224:5 [tuikit engine wasm] [seat_layout_handler.cc:1106] |SynchronizeSeatLayoutTemplate|retry_count:3
+VM3234:7 LiteChat[20:25:0:451] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {},\n   \"Head\" : {\n      \"Command\" : \"live_engine_srv.get_mix_template\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"live_engine_srv.get_mix_template"}] 
+basic.js:1 LiteChat[20:25:0:451] <DEBUG> [getUserProfile] getUserProfile start params: [{"userIDList":["951265311"]}]
+VM3224:5 [tuikit engine wasm] [config_center.cc:170] |OnRequestCloudConfig|error_code:0, error_message:success, cloud config:null
+
+VM3224:5 [tuikit engine wasm] [account_manager.cc:126] async synchronize, value:18446744073709551615
+0049cb3e:0x47473 20:25:00.452 TUIRoomEngine.login success.
+server.js:75 LiteChat[20:25:0:452] <DEBUG> [getUserProfile] getUserProfile start params: [{"userIDList":["951265311"]}]
+basic.js:1 LiteChat[20:25:0:465] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step commercial-config-update completed successfully at 2026-01-21T12:25:00.465Z (45ms)
+basic.js:1 LiteChat[20:25:0:467] <INFO> [_fetchCloudConfigIfLogin] {"int32_error_code":0,"str_error_message":"success","uint32_sdkappid":1400704311,"uint64_version":5257039971529,"str_json_config":"{\"cmd_frequency_limit\":\"[]\",\"enable_webrtc_leb\":\"0\",\"enable_webrtc_media_control\":\"1\",\"enable_worker\":\"1\",\"evt_rpt_sdkappid_bl\":\"1400604440\",\"polling_interval\":\"1200\",\"polling_interval_plus\":\"2000\",\"polling_no_msg_count\":\"20\",\"polling_simplified_msg\":\"1\",\"pull_on_invite\":\"0\",\"room_server_config\":\"\\\"\\\"\",\"rtc_cmd\":\"[\\\"callkit_records_svr.*\\\"]\",\"topic_msg_limit\":\"1000\",\"upload_size_limit\":\"{ \\\"a\\\": 20, \\\"f\\\": 100, \\\"i\\\": 20, \\\"v\\\": 100}\"}","uint32_expired_time":21600}
+index.esm.js:3 20:25:00.468 onServerConfigUpdated: {"config":{"cmd_frequency_limit":"[]","enable_webrtc_leb":"0","enable_webrtc_media_control":"1","enable_worker":"1","evt_rpt_sdkappid_bl":"1400604440","polling_interval":"1200","polling_interval_plus":"2000","polling_no_msg_count":"20","polling_simplified_msg":"1","pull_on_invite":"0","room_server_config":"\"\"","rtc_cmd":"[\"callkit_records_svr.*\"]","topic_msg_limit":"1000","upload_size_limit":"{ \"a\": 20, \"f\": 100, \"i\": 20, \"v\": 100}"}}
+VM3224:5 [tuikit engine wasm] [im_event_channel_wasm.cc:71] js notify Native OnJSEvent, [event_id:onServerConfigUpdated]
+VM3224:5 [tuikit engine wasm] [im_event_channel_wasm.cc:203] onServerConfigUpdated
+VM3224:5 [tuikit engine wasm] [config_center.cc:151] request cloud config
+VM3234:7 LiteChat[20:25:0:468] <DEBUG> [callExperimentalAPI.getServerConfig start params: "room_server_config"] 
+VM3224:5 [tuikit engine wasm] [command_frequency_checker.cc:38] |SynchronizeCommandFrequencyLimitConfig|synchronize command frequency limit
+VM3234:7 LiteChat[20:25:0:469] <DEBUG> [callExperimentalAPI.getServerConfig start params: "room_server_config"] 
+VM3224:5 [tuikit engine wasm] [config_center.cc:170] |OnRequestCloudConfig|error_code:-1, error_message:invalid json data, cloud config:""
+
+VM3224:5 [tuikit engine wasm] [command_frequency_checker.cc:56] |OnSynchronizeCommandFrequencyLimitConfig|error_code:-1, error_message:invalid json data, limit:null
+
+basic.js:1 LiteChat[20:25:0:469] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step cloud-config-sync completed successfully at 2026-01-21T12:25:00.469Z (48ms)
+basic.js:1 LiteChat[20:25:0:470] <DEBUG> [_addBlacklistMap] friend _addBlacklistMap blackList: []
+basic.js:1 LiteChat[20:25:0:470] <DEBUG> [friend _emitBlackListUpdated blackList:[]] 
+basic.js:1 LiteChat[20:25:0:470] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step user-profile-sync completed successfully at 2026-01-21T12:25:00.470Z (49ms)
+basic.js:1 LiteChat[20:25:0:470] <DEBUG> [syncFriendGroupListFromServer] friend syncFriendGroupListFromServer ok. count: 0
+basic.js:1 LiteChat[20:25:0:475] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step conversation-group-list-sync completed successfully at 2026-01-21T12:25:00.475Z (51ms)
+basic.js:1 LiteChat[20:25:0:487] <DEBUG> [_fetchFriendProfile] friend _fetchFriendProfile
+basic.js:1 LiteChat[20:25:0:488] <DEBUG> [syncFriendListFromServer] friend syncFriendListFromServer ok
+basic.js:1 LiteChat[20:25:0:489] <INFO> [getMyProfile] getMyProfile success  
+basic.js:1 LiteChat[20:25:0:489] <INFO> [getUserProfile] getUserProfile success getUserProfile query:1 success:1 fail:0 from cache:0 undefined
+index.esm.js:3 20:25:00.489 [tim] call getUserProfile success
+VM3224:5 [tuikit engine wasm] [account_manager.cc:287] onUpdateLoginUserFromIM, [error_code: 0, error_message: success]
+VM3224:5 [tuikit engine wasm] [account_manager.cc:297] onUpdateLoginUserFromIM success, [user_id: 951265311, user_name: 951265311]
+basic.js:1 LiteChat[20:25:0:490] <INFO> [getUserProfile] getUserProfile success getUserProfile query:1 success:1 fail:0 from cache:0 undefined
+basic.js:1 LiteChat[20:25:0:490] <DEBUG> [updateMyProfile] updateMyProfile start params: [{"nick":"951265311","avatar":"","profileCustomField":[]}]
+basic.js:1 LiteChat[20:25:0:491] <DEBUG> [_pagingGetGroupList] GetGroupList._pagingGetGroupList ok. offset:0 limit:200 total:7 isCompleted:true current:7 isCommunityRelay:false
+basic.js:1 LiteChat[20:25:0:491] <DEBUG> [_pagingGetGroupList] GetGroupList._pagingGetGroupList start to get community list
+VM3224:5 [tuikit engine wasm] [seat_layout_handler.cc:1127] |OnSynchronizeSeatLayoutTemplate|retry_count:3, error_code:0, error_message:, request_id:1e2ef75c-06bd-497a-998a-5af5675091b7
+VM3224:5 [tuikit engine wasm] [seat_layout_handler.cc:1171] |OnSynchronizeSeatLayoutTemplate|cloud template list:[200,201,400,600,601,800,801,802,]
+basic.js:1 LiteChat[20:25:0:496] <INFO> [getUserProfile] getUserProfile success getUserProfile query:1 success:1 fail:0 from cache:0 undefined
+index.esm.js:3 20:25:00.496 [tim] call getUserProfile success
+VM3224:5 [tuikit engine wasm] [account_manager.cc:287] onUpdateLoginUserFromIM, [error_code: 0, error_message: success]
+VM3224:5 [tuikit engine wasm] [account_manager.cc:297] onUpdateLoginUserFromIM success, [user_id: 951265311, user_name: 951265311]
+basic.js:1 LiteChat[20:25:0:498] <DEBUG> [_pagingGetGroupList] GetGroupList._pagingGetGroupList ok. offset:0 limit:200 total:7 isCompleted:true current:7 isCommunityRelay:false
+basic.js:1 LiteChat[20:25:0:498] <DEBUG> [_pagingGetGroupList] GetGroupList._pagingGetGroupList start to get community list
+VM3224:5 [tuikit engine wasm] [seat_layout_handler.cc:1127] |OnSynchronizeSeatLayoutTemplate|retry_count:3, error_code:0, error_message:, request_id:1e2ef75c-e0cd-4e68-97fb-be9ae98e0346
+VM3224:5 [tuikit engine wasm] [seat_layout_handler.cc:1171] |OnSynchronizeSeatLayoutTemplate|cloud template list:[200,201,400,600,601,800,801,802,]
+basic.js:1 LiteChat[20:25:0:506] <INFO> [getUserProfile] getUserProfile success getUserProfile query:1 success:1 fail:0 from cache:0 undefined
+basic.js:1 LiteChat[20:25:0:506] <DEBUG> [updateMyProfile] updateMyProfile start params: [{"nick":"951265311","avatar":"","profileCustomField":[]}]
+index.esm.js:3 20:25:00.507 TUIRoomEngine.callExperimentalAPI {"api":"setFramework","params":{"component":"TUILiveKit","language":"react"}}
+0049cb3e:0x47473 20:25:00.507 TUIRoomEngine.callExperimentalAPI success.
+trtc-cloud-js-sdk.js:3898 TRTC[20:25:00:507] <INFO> [↑roomEngine2] liveListManager.joinLive with: live_laoda
+VM3224:5 [tuikit engine wasm] [live_list_extension.cc:303] |JoinLive|join live|step1:enter live room:live_laoda
+VM3224:5 [tuikit engine wasm] [room_manager.cc:186] |EnterRoom|room_id:live_laoda, room_type:live, password:
+VM3224:5 [tuikit engine wasm] [room_operation_handler.cc:247] |WillEnterZeusRoom|room_id:live_laoda, room_type:live
+VM3224:5 [tuikit engine wasm] [unlimited_room_extension.cc:120] |ProcessWillEnterZeusRoomNotify|[room_id: live_laoda]
+VM3234:7 TRTC[20:25:00:508] <DEBUG> [↑roomEngine3] [trtcCloud] callExperimentalAPI params ["{\"api\":\"setPrivateConfig\",\"params\":{\"configs\":[{\"default\":1,\"key\":\"Liteav.engine.set.live.qos.audience.strategy.version\",\"value\":1}]}}\n"] object
+VM3234:7 TRTC[20:25:00:508] <INFO> [↑tc1] trtcCloud.callExperimentalAPI {"api":"setPrivateConfig","params":{"configs":[{"default":1,"key":"Liteav.engine.set.live.qos.audience.strategy.version","value":1}]}}
+
+VM3224:5 [tuikit engine wasm] [unlimited_room_extension.cc:137] |OnGetRoomInfo|[code: 0, message:, json:]
+VM3234:7 LiteChat[20:25:0:509] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {\n      \"Password\" : \"\"\n   },\n   \"Head\" : {\n      \"Command\" : \"live_engine_srv.enter_room\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"live_laoda\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"live_engine_srv.enter_room"}] 
+index.esm.js:3 20:25:00.509 [trtcCloud] callExperimentalAPI success
+basic.js:1 LiteChat[20:25:0:509] <INFO> [getUserProfile] getUserProfile success getUserProfile query:1 success:1 fail:0 from cache:0 undefined
+LoginState.js:44 LiteChat[20:25:0:509] <DEBUG> [updateMyProfile] updateMyProfile start params: [{"nick":"951265311","avatar":"","profileCustomField":[]}]
+basic.js:1 LiteChat[20:25:0:545] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step unread-message-sync completed successfully at 2026-01-21T12:25:00.545Z (123ms)
+basic.js:1 LiteChat[20:25:0:545] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step signaling-message-recover started at 2026-01-21T12:25:00.545Z
+basic.js:1 LiteChat[20:25:0:545] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step update-topic-after-unread-sync-finished started at 2026-01-21T12:25:00.545Z
+basic.js:1 LiteChat[20:25:0:545] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step signaling-message-recover completed successfully at 2026-01-21T12:25:00.545Z (0ms)
+basic.js:1 LiteChat[20:25:0:579] <DEBUG> [_syncGroupList] GetGroupList._syncGroupList ok, count:7
+basic.js:1 LiteChat[20:25:0:580] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step group-list-sync completed successfully at 2026-01-21T12:25:00.580Z (156ms)
+basic.js:1 LiteChat[20:25:0:580] <INFO> [updateMyProfile] updateMyProfile success profileArray: [{"tag":"Tag_Profile_IM_Nick","value":"951265311"},{"tag":"Tag_Profile_IM_Image","value":""}] undefined
+index.esm.js:3 20:25:00.582 listen for event: onRemoteUserEnterRoom
+index.esm.js:3 20:25:00.583 listen for event: onRemoteUserLeaveRoom
+basic.js:1 LiteChat[20:25:0:587] <DEBUG> [_syncGroupList] GetGroupList._syncGroupList ok, count:7
+basic.js:1 LiteChat[20:25:0:588] <INFO> [getGroupList] getGroupList success  
+index.js:1 TUIGroupService.init, getGroupList count:7
+basic.js:1 LiteChat[20:25:0:590] <INFO> [updateMyProfile] updateMyProfile success profileArray: [{"tag":"Tag_Profile_IM_Nick","value":"951265311"},{"tag":"Tag_Profile_IM_Image","value":""}] undefined
+basic.js:1 LiteChat[20:25:0:595] <INFO> [updateMyProfile] updateMyProfile success profileArray: [{"tag":"Tag_Profile_IM_Nick","value":"951265311"},{"tag":"Tag_Profile_IM_Image","value":""}] undefined
+basic.js:1 LiteChat[20:25:0:657] <DEBUG> [updateLocalConversationList]  newConversationList: 6
+basic.js:1 LiteChat[20:25:0:657] <DEBUG> [_emitTotalUnreadCountUpdate]  from 0 to 3
+basic.js:1 LiteChat[20:25:0:658] <INFO> [_syncConversationList] success count:6
+basic.js:1 LiteChat[20:25:0:658] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step conversation-list-sync completed successfully at 2026-01-21T12:25:00.658Z (234ms)
+basic.js:1 LiteChat[20:25:0:658] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step conversation-update-after-unread-sync-finished started at 2026-01-21T12:25:00.658Z
+basic.js:1 LiteChat[20:25:0:658] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step conversation-update-after-group-list-sync-finished started at 2026-01-21T12:25:00.658Z
+basic.js:1 LiteChat[20:25:0:658] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step conversation-group-update started at 2026-01-21T12:25:00.658Z
+basic.js:1 LiteChat[20:25:0:658] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step conversation-update-after-unread-sync-finished completed successfully at 2026-01-21T12:25:00.658Z (0ms)
+basic.js:1 LiteChat[20:25:0:658] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step conversation-update-after-group-list-sync-finished completed successfully at 2026-01-21T12:25:00.658Z (0ms)
+basic.js:1 LiteChat[20:25:0:658] <DEBUG> [_executeWorkflowStep] [Workflow sync-server-info-after-login] Step conversation-group-update completed successfully at 2026-01-21T12:25:00.658Z (0ms)
+basic.js:1 LiteChat[20:25:0:658] <DEBUG> [executeWorkflow] [Workflow sync-server-info-after-login] Completed execution at 2026-01-21T12:25:00.658Z
+VM3224:5 [tuikit engine wasm] [room_operation_handler.cc:580] |HandleEnterZeusRoomResponse|request_id:1e2ef75c-ea2d-40a5-92b2-1d2d7203c2fa, room_info:< [version:1, room_id:live_laoda, room_type:live, room_name:胖娃, owner_id:laoda, owner_name:, owner_avatar_url:, is_camera_disable_for_all_user:0, is_microphone_disable_for_all_user:0, is_screen_share_disable_for_all_user:0, is_message_disable_for_all_user:0, is_unlimited_room_enabled:1, is_multi_playback_quality_enabled:0, origin_video_quality:unknown, cdn_stream_url:, create_time:1768994724000, room_member_count:0, is_seat_enabled:1, keep_owner_on_seat:1, max_seat_count:9, seat_mode:applyToTake]>
+VM3224:5 TRTC[20:25:00:660] <INFO> [↑tc1] trtcCloud.callExperimentalAPI {"api":"KeyMetricsStats","params":{"base":100,"key":101803,"opt":"number","value":151,"version":"3.6.2.76"}}
+
+VM3224:5 [tuikit engine wasm] [room_operation_handler.cc:763] |ReportFrameworkInfo|report framework by TUIKit
+VM3234:7 TRTC[20:25:00:660] <DEBUG> [↑roomEngine3] [trtcCloud] callExperimentalAPI params ["{\"api\":\"setFramework\",\"params\":{\"component\":21,\"framework\":30,\"language\":7}}\n"] object
+VM3234:7 TRTC[20:25:00:660] <INFO> [↑tc1] trtcCloud.callExperimentalAPI {"api":"setFramework","params":{"component":21,"framework":30,"language":7}}
+
+VM3224:5 [tuikit engine wasm] [unlimited_room_extension.cc:156] |ProcessDidEnterZeusRoomEventNotify|[room_id: live_laoda, error: 0]
+VM3224:5 [tuikit engine wasm] [live_player_impl.cc:32] |LivePlayerImpl|create livePlayerImpl [room_id:live_laoda]
+VM3224:5 [tuikit engine wasm] [live_player_wasm.cc:32] |LivePlayerWASM|live create player: [room_id:live_laoda]
+VM3235:4 20:25:00.661 [JSPlayer] constructor false
+VM3251:5 TRTC[20:25:00:661] <DEBUG> [↑roomEngine3] [JSPlayer] setMaxNumberOfReconnection 100
+VM3251:5 TRTC[20:25:00:661] <DEBUG> [↑roomEngine3] [JSPlayer] setSecondsBetweenReconnection 3
+VM3228:5 TRTC[20:25:00:662] <DEBUG> [↑roomEngine3] [JSPlayer] bindObserver
+VM3224:5 [tuikit engine wasm] [trtc_player.cc:37] |TRTCPlayer|create trtc player [room_id:live_laoda]
+VM3226:5 TRTC[20:25:00:662] <DEBUG> [↑r3] bind logger parent: t3
+VM3226:5 TRTC[20:25:00:662] <DEBUG> [↑kpm] bind logger parent: r3
+VM3226:5 TRTC[20:25:00:662] <DEBUG> [↑am] bind logger parent: r3
+VM3226:5 TRTC[20:25:00:662] <DEBUG> [↑vm] bind logger parent: r3
+VM3226:5 TRTC[20:25:00:663] <DEBUG> [↑vc-s] bind logger parent: vm
+VM3226:5 TRTC[20:25:00:667] <INFO> [↑t3-r3] sdpSemantics: unified-plan, netType: unknown
+VM3226:5 TRTC[20:25:00:667] <DEBUG> [↑h-d] bind logger parent: r3
+VM3226:5 TRTC[20:25:00:667] <INFO> [↑t3] create() {"enableSEI":true,"assetsPath":"","enableVolumeControlInIOS":true,"plugins":["VideoMixer","LEBPlayer"]}
+VM3226:5 TRTC[20:25:00:667] <DEBUG> [↑vmix2] bind logger parent: r3
+VM3226:5 TRTC[20:25:00:667] <INFO> [↑t3-r3-vmix2] created
+VM3226:5 TRTC[20:25:00:667] <DEBUG> [↑LEB] bind logger parent: r3
+VM3226:5 TRTC[20:25:00:668] <DEBUG> [↑vp] bind logger parent: LEB
+VM3226:5 TRTC[20:25:00:668] <INFO> [↑t3-r3-LEB-vp] create video-player vp
+VM3226:5 TRTC[20:25:00:668] <DEBUG> [↑ap] bind logger parent: LEB
+VM3226:5 TRTC[20:25:00:668] <INFO> [↑t3-r3-LEB-ap] create audio-player ap
+VM3226:5 TRTC[20:25:00:668] <DEBUG> [↑pip] bind logger parent: LEB
+VM3226:5 TRTC[20:25:00:669] <DEBUG> [↑ax3] bind logger parent: r3
+VM3226:5 TRTC[20:25:00:669] <INFO> [↑t3-r3-ax3] created id=ax3
+VM3226:5 TRTC[20:25:00:669] <DEBUG> [↑ap3] bind logger parent: r3
+VM3226:5 TRTC[20:25:00:669] <INFO> [↑t3-r3-ap3] created id=ap3
+VM3226:5 TRTC[20:25:00:669] <DEBUG> [↑ad3] bind logger parent: r3
+VM3226:5 TRTC[20:25:00:669] <INFO> [↑t3-r3-ad3] created id=ad3
+VM3226:5 TRTC[20:25:00:669] <DEBUG> [↑TRTCAudioDecoder] bind logger parent: r3
+VM3226:5 TRTC[20:25:00:669] <DEBUG> [↑dm3] bind logger parent: r3
+VM3226:5 TRTC[20:25:00:669] <INFO> [↑t3-r3-dm3] created
+VM3226:5 TRTC[20:25:00:670] <DEBUG> [↑sei1] bind logger parent: r3
+VM3226:5 TRTC[20:25:00:670] <INFO> [↑t3-r3-sei1] [sei] created id=sei1
+VM3226:5 TRTC[20:25:00:670] <INFO> [↑t3] startPlugin() 4 ["SEI",null]
+VM3226:5 TRTC[20:25:00:670] <DEBUG> [↑t3] on sei-message
+VM3226:5 TRTC[20:25:00:670] <DEBUG> [↑t3] emit device-changed [{"type":"speaker","action":"active","device":{"kind":"audiooutput","deviceId":"default","groupId":"49ce2aaeccf4caa2d63396360fc11776120c49813a713c77dd62c37d5c073e31","label":"默认 - 外置耳机 (Built-in)"}}]
+VM3226:5 TRTC[20:25:00:670] <DEBUG> [↑r4] bind logger parent: t4
+VM3226:5 TRTC[20:25:00:670] <DEBUG> [↑kpm] bind logger parent: r4
+VM3226:5 TRTC[20:25:00:671] <DEBUG> [↑am] bind logger parent: r4
+VM3226:5 TRTC[20:25:00:671] <DEBUG> [↑vm] bind logger parent: r4
+VM3226:5 TRTC[20:25:00:671] <DEBUG> [↑vc-s] bind logger parent: vm
+VM3226:5 TRTC[20:25:00:672] <INFO> [↑t4-r4] sdpSemantics: unified-plan, netType: unknown
+VM3226:5 TRTC[20:25:00:672] <DEBUG> [↑h-d] bind logger parent: r4
+VM3226:5 TRTC[20:25:00:673] <INFO> [↑t4] create() {}
+VM3226:5 TRTC[20:25:00:673] <DEBUG> [↑ax4] bind logger parent: r4
+VM3226:5 TRTC[20:25:00:673] <INFO> [↑t4-r4-ax4] created id=ax4
+VM3226:5 TRTC[20:25:00:673] <DEBUG> [↑ap4] bind logger parent: r4
+VM3226:5 TRTC[20:25:00:673] <INFO> [↑t4-r4-ap4] created id=ap4
+VM3226:5 TRTC[20:25:00:673] <DEBUG> [↑ad4] bind logger parent: r4
+VM3226:5 TRTC[20:25:00:673] <INFO> [↑t4-r4-ad4] created id=ad4
+VM3226:5 TRTC[20:25:00:673] <DEBUG> [↑TRTCAudioDecoder] bind logger parent: r4
+VM3226:5 TRTC[20:25:00:673] <DEBUG> [↑dm4] bind logger parent: r4
+VM3226:5 TRTC[20:25:00:673] <INFO> [↑t4-r4-dm4] created
+VM3226:5 TRTC[20:25:00:674] <DEBUG> [↑t4] emit device-changed [{"type":"speaker","action":"active","device":{"kind":"audiooutput","deviceId":"default","groupId":"49ce2aaeccf4caa2d63396360fc11776120c49813a713c77dd62c37d5c073e31","label":"默认 - 外置耳机 (Built-in)"}}]
+VM3226:5 TRTC[20:25:00:674] <DEBUG> [↑t3] on error
+VM3226:5 TRTC[20:25:00:674] <DEBUG> [↑t3] on remote-user-enter
+VM3226:5 TRTC[20:25:00:674] <DEBUG> [↑t3] on remote-user-exit
+VM3226:5 TRTC[20:25:00:674] <DEBUG> [↑t3] on remote-audio-available
+VM3226:5 TRTC[20:25:00:674] <DEBUG> [↑t3] on remote-audio-unavailable
+VM3226:5 TRTC[20:25:00:674] <DEBUG> [↑t3] on remote-video-available
+VM3226:5 TRTC[20:25:00:674] <DEBUG> [↑t3] on remote-video-unavailable
+VM3226:5 TRTC[20:25:00:674] <DEBUG> [↑t3] on audio-volume
+VM3226:5 TRTC[20:25:00:674] <DEBUG> [↑t3] on kicked-out
+VM3226:5 TRTC[20:25:00:674] <DEBUG> [↑t3] on network-quality
+VM3226:5 TRTC[20:25:00:674] <DEBUG> [↑t3] on autoplay-failed
+VM3226:5 TRTC[20:25:00:674] <DEBUG> [↑t3] on sei-message
+VM3226:5 TRTC[20:25:00:675] <DEBUG> [↑t3] on statistics
+VM3226:5 TRTC[20:25:00:675] <DEBUG> [↑t3] on screen-share-stopped
+VM3226:5 TRTC[20:25:00:675] <DEBUG> [↑t3] on publish-state-changed
+VM3226:5 TRTC[20:25:00:675] <DEBUG> [↑t3] on first-video-frame
+VM3226:5 TRTC[20:25:00:675] <DEBUG> [↑t3] on audio-play-state-changed
+VM3226:5 TRTC[20:25:00:675] <DEBUG> [↑t3] on device-changed
+VM3226:5 TRTC[20:25:00:675] <DEBUG> [↑t3] on custom-message
+VM3226:5 TRTC[20:25:00:675] <DEBUG> [↑t3] on connection-state-changed
+VM3226:5 TRTC[20:25:00:675] <DEBUG> [↑t3] on picture-in-picture-state-changed
+VM3226:5 TRTC[20:25:00:675] <DEBUG> [↑t3] on autoplay-failed
+VM3226:5 TRTC[20:25:00:675] <DEBUG> [↑t3] on picture-in-picture-state-changed
+VM3234:7 TRTC[20:25:00:675] <DEBUG> [↑roomEngine3] [trtcCloud] callExperimentalAPI params ["{\"api\":\"enablePreloadVideoDecoder\",\"params\":{\"enable\":true}}\n"] object
+VM3234:7 TRTC[20:25:00:676] <INFO> [↑tc2] trtcCloud.callExperimentalAPI {"api":"enablePreloadVideoDecoder","params":{"enable":true}}
+
+VM3234:7 TRTC[20:25:00:676] <DEBUG> [↑roomEngine3] [trtcCloud] callExperimentalAPI params ["{\"api\":\"checkDuplicateEnterRoom\",\"params\":{\"check\":1}}\n"] object
+VM3234:7 TRTC[20:25:00:676] <INFO> [↑tc2] trtcCloud.callExperimentalAPI {"api":"checkDuplicateEnterRoom","params":{"check":1}}
+
+VM3234:7 TRTC[20:25:00:676] <DEBUG> [↑roomEngine3] [trtcCloud] callExperimentalAPI params ["{\"api\":\"setViewBackgroundColor\",\"params\":{\"backgroundColor\":0}}\n"] object
+VM3234:7 TRTC[20:25:00:676] <INFO> [↑tc2] trtcCloud.callExperimentalAPI {"api":"setViewBackgroundColor","params":{"backgroundColor":0}}
+
+VM3234:7 TRTC[20:25:00:676] <DEBUG> [↑roomEngine3] [trtcCloud] callExperimentalAPI params ["{\"api\":\"setAudienceLatencyLevel\",\"params\":{\"latencyLevel\":2}}\n"] object
+VM3234:7 TRTC[20:25:00:676] <INFO> [↑tc2] trtcCloud.callExperimentalAPI {"api":"setAudienceLatencyLevel","params":{"latencyLevel":2}}
+
+VM3224:5 [tuikit engine wasm] [trtc_player.cc:213] |SetTRTCExtremeLiveStreamingMode|SetTRTCExtremeLiveStreamingMode [room_id:live_laoda, latencyLevel:2]
+VM3234:7 TRTC[20:25:00:677] <DEBUG> [↑roomEngine3] [trtcCloud] callExperimentalAPI params ["{\"api\":\"setSEIPayloadType\",\"params\":{\"opt\":1,\"payloadType\":243}}\n"] object
+VM3234:7 TRTC[20:25:00:677] <INFO> [↑tc2] trtcCloud.callExperimentalAPI {"api":"setSEIPayloadType","params":{"opt":1,"payloadType":243}}
+
+VM3234:7 TRTC[20:25:00:677] <DEBUG> [↑roomEngine3] [trtcCloud] callExperimentalAPI params ["{\"api\":\"setSEIPayloadType\",\"params\":{\"opt\":1,\"payloadType\":100}}\n"] object
+VM3234:7 TRTC[20:25:00:677] <INFO> [↑tc2] trtcCloud.callExperimentalAPI {"api":"setSEIPayloadType","params":{"opt":1,"payloadType":100}}
+
+VM3224:5 [tuikit engine wasm] [room_operation_handler.cc:298] |WillEnterTRTCRoom|room_id:live_laoda, room_type:live
+VM3224:5 [tuikit engine wasm] [trtc_state_handler.cc:102] |ProcessWillEnterTRTCRoomNotify|is_interrupted [room_id:live_laoda]
+VM3224:5 [tuikit engine wasm] [room_pipeline_client.cc:152] onUserVideoStateChanged-camera: [user_id:livekit_1400704311_feedback_live_laoda, has_video:1, reason:by self]
+LivePlayer.tsx:117 onUserVideoStateChanged event: {userId: 'livekit_1400704311_feedback_live_laoda', streamType: 0, hasVideo: true, reason: 0}
+LivePlayer.tsx:120 TRTC[20:25:00:678] <INFO> [↑roomEngine2] roomEngine.setRemoteVideoView with options:  livekit_1400704311_feedback_live_laoda 0 live-player-video-1768998299753
+VM3224:5 [tuikit engine wasm] [room_engine_wasm.cc:421] jS call WASM setRemoteVideoView,[user_id:livekit_1400704311_feedback_live_laoda, stream_type:0]
+VM3224:5 [tuikit engine wasm] [room_pipeline.cc:453] setRemoteVideoView: [user_id:livekit_1400704311_feedback_live_laoda, stream_type:camera]
+VM3224:5 [tuikit engine wasm] [stream_playback_handler.cc:119] |ProcessWillSetRemoteVideoViewNotify|[is_interrupt:true, room_id:live_laoda, user_id:livekit_1400704311_feedback_live_laoda]
+VM3224:5 [tuikit engine wasm] [live_player_wasm.cc:225] |SetRenderView|live setRenderView [view: live-player-video-1768998299753]
+VM3253:6 TRTC[20:25:00:679] <DEBUG> [↑roomEngine3] [JSPlayer] callJS setRenderView
+VM3224:5 TRTC[20:25:00:679] <DEBUG> [↑roomEngine3] [JSPlayer] setRenderView live-player-video-1768998299753
+VM3224:5 [tuikit engine wasm] [live_player_wasm.cc:308] |operator()|live call js function [function_name: setRenderView] success
+VM3224:5 [tuikit engine wasm] [trtc_player.cc:102] |SetRenderView|set render view [room_id:live_laoda]
+VM3234:7 TRTC[20:25:00:679] <DEBUG> [↑roomEngine3] [trtcCloud] updateRemoteView params ["livekit_1400704311_feedback_live_laoda","live-player-video-1768998299753",0] object
+VM3234:7 TRTC[20:25:00:680] <INFO> [↑tc2] trtcCloud.updateRemoteView with params:  livekit_1400704311_feedback_live_laoda live-player-video-1768998299753 0
+VM3234:7 TRTC[20:25:00:680] <DEBUG> [↑roomEngine3] [trtcCloud] callExperimentalAPI params ["{\"api\":\"setViewBackgroundColor\",\"params\":{\"backgroundColor\":0}}\n"] object
+VM3234:7 TRTC[20:25:00:680] <INFO> [↑tc2] trtcCloud.callExperimentalAPI {"api":"setViewBackgroundColor","params":{"backgroundColor":0}}
+
+0049cb3e:0x47473 TRTC[20:25:00:680] <DEBUG> [↑roomEngine2] roomEngine.setRemoteVideoView success 
+VM3224:5 [tuikit engine wasm] [room_pipeline.cc:459] setRemoteVideoView is interrupt
+0049cb3e:0xce3b6 TRTC[20:25:00:680] <INFO> [↑roomEngine3] RoomEngine received event: [onUserVideoStateChanged] {"userId":"livekit_1400704311_feedback_live_laoda","streamType":0,"hasVideo":true,"reason":0}
+VM3224:5 [tuikit engine wasm] [room_operation_handler.cc:304] |WillEnterTRTCRoom|interruptted, room_id:live_laoda, room_type:live
+VM3234:7 TRTC[20:25:00:680] <DEBUG> [↑roomEngine3] [tim] getUserProfile with params {"userIDList":["laoda"]}
+VM3234:7 LiteChat[20:25:0:681] <DEBUG> [getUserProfile] getUserProfile start params: [{"userIDList":["laoda"]}]
+index.esm.js:3 20:25:00.681 [trtcCloud] callExperimentalAPI success
+trtc-cloud-js-sdk.js:3898 TRTC[20:25:00:682] <INFO> [↑t3] startPlugin() success 4 SEI 
+index.esm.js:3 20:25:00.682 [trtcCloud] callExperimentalAPI success
+index.esm.js:3 20:25:00.682 [trtcCloud] callExperimentalAPI success
+index.esm.js:3 20:25:00.682 [trtcCloud] callExperimentalAPI success
+index.esm.js:3 20:25:00.682 [trtcCloud] callExperimentalAPI success
+index.esm.js:3 20:25:00.682 [trtcCloud] callExperimentalAPI success
+index.esm.js:3 20:25:00.682 [trtcCloud] callExperimentalAPI success
+index.esm.js:3 20:25:00.682 [trtcCloud] updateRemoteView success
+index.esm.js:3 20:25:00.682 [trtcCloud] callExperimentalAPI success
+LivePlayer.tsx:125 TRTC[20:25:00:683] <INFO> [↑roomEngine2] roomEngine.muteRemoteAudioStream with options {"userId":"livekit_1400704311_feedback_live_laoda","isMute":false}
+VM3224:5 [tuikit engine wasm] [room_engine_wasm.cc:517] jS call WASM muteRemoteAudioStream [user_id:livekit_1400704311_feedback_live_laoda, is_mute:0]
+VM3224:5 [tuikit engine wasm] [room_pipeline.cc:507] muteRemoteAudioStream: [user_id:livekit_1400704311_feedback_live_laoda, is_mute:0]
+VM3224:5 [tuikit engine wasm] [stream_playback_handler.cc:133] |ProcessWillMuteRemoteAudioNotify|[is_interrupt:true, room_id:live_laoda, user_id:livekit_1400704311_feedback_live_laoda]
+VM3224:5 [tuikit engine wasm] [room_pipeline.cc:512] muteRemoteAudioStream is interrupt
+basic.js:1 LiteChat[20:25:0:732] <INFO> [getUserProfile] getUserProfile success getUserProfile query:1 success:1 fail:0 from cache:0 undefined
+index.esm.js:3 20:25:00.732 [tim] call getUserProfile success
+VM3224:5 [tuikit engine wasm] [room_heart_beat.cc:31] |StartHeartBeat|start heart-beat, room_id:live_laoda, room_type:live, long_polling_key:3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw==
+VM3234:7 LiteChat[20:25:0:733] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {\n      \"LongPollingKeyList\" : [\n         \"3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw==\"\n      ],\n      \"RoomIdList\" : [ \"live_laoda\" ]\n   },\n   \"Head\" : {\n      \"Command\" : \"live_engine_srv.heart_beat\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"live_engine_srv.heart_beat"}] 
+VM3234:7 LiteChat[20:25:0:733] <DEBUG> [callExperimentalAPI.startMessageLongPolling start params: {"groupID":"live_laoda","longPollingKey":"3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw==","longPollingSequence":176}] 
+VM3234:7 LiteChat[20:25:0:734] <DEBUG> [startMessageLongPolling] LiveHandler.startMessageLongPolling isUnlimited:false      groupID:live_laoda longPollingKey:3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw== longPollingSequence:176
+VM3234:7 LiteChat[20:25:0:734] <DEBUG> [_startPolling] AVChatRoomHandler._startPolling groupID:live_laoda
+VM3234:7 Polling.start pollingInterval:1200
+VM3224:5 [tuikit engine wasm] [live_list_extension.cc:329] |OnJoinLive|join live|finish with general member, room_id:live_laoda
+0049cb3e:0x102abc TRTC[20:25:00:735] <INFO> [↑roomEngine2] LiveListManager.joinLive success {"activityStatus":0,"backgroundUrl":"https://liteav-test-1252463788.cos.ap-guangzhou.myqcloud.com/voice_room/voice_room_cover1.png","basicRoomInfo":{"createTime":1768994724000,"isCameraDisableForAllUser":false,"isMessageDisableForAllUser":false,"isMicrophoneDisableForAllUser":false,"isScreenShareDisableForAllUser":false,"isSeatEnabled":true,"keepOwnerOnSeat":true,"maxSeatCount":9,"ownerAvatarUrl":"https://liteav.sdk.qcloud.com/app/res/picture/voiceroom/avatar/user_avatar2.png","ownerId":"laoda","ownerName":"胖娃","password":"","roomId":"live_laoda","roomMemberCount":0,"roomName":"胖娃","roomOwner":"laoda","roomType":2,"seatMode":2,"version":1},"categoryList":[],"coverUrl":"https://liteav-test-1252463788.cos.ap-guangzhou.myqcloud.com/voice_room/voice_room_cover1.png","createTime":1768994724000,"isGiftEnabled":true,"isLikeEnabled":true,"isMessageDisableForAllUser":false,"isPublicVisible":true,"isSeatEnabled":true,"keepOwnerOnSeat":true,"maxSeatCount":9,"name":"胖娃","notice":"","ownerAvatarUrl":"https://liteav.sdk.qcloud.com/app/res/picture/voiceroom/avatar/user_avatar2.png","ownerName":"胖娃","roomId":"live_laoda","roomOwner":"laoda","seatLayoutTemplateId":600,"seatMode":2,"totalMessageCount":0,"totalViewers":101}
+VM3234:7 TRTC[20:25:00:735] <DEBUG> [↑roomEngine3] [tim] getUserProfile with params {"userIDList":["951265311"]}
+VM3234:7 LiteChat[20:25:0:735] <DEBUG> [getUserProfile] getUserProfile start params: [{"userIDList":["951265311"]}]
+VM3224:5 [tuikit engine wasm] [seat_info_fetcher.cc:510] |ProcessDidEnterTRTCRoomEvent|room_id:live_laoda
+VM3234:7 LiteChat[20:25:0:735] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {},\n   \"Head\" : {\n      \"Command\" : \"room_engine_mic.get_seat_list\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw==\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"live_laoda\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"room_engine_mic.get_seat_list"}] 
+VM3224:5 [tuikit engine wasm] [live_connection_extension.cc:744] |SendSynchronizeConnectedUserListRequest|room_id:live_laoda
+VM3234:7 LiteChat[20:25:0:736] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {},\n   \"Head\" : {\n      \"Command\" : \"live_engine_pk.get_connection_info\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw==\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"live_laoda\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"live_engine_pk.get_connection_info"}] 
+VM3224:5 [tuikit engine wasm] [seat_layout_handler.cc:488] |HandleSeatLayoutChangedForAnchor|ignore, not use anchor layout, invoker_name:EnterRoom
+VM3234:7 LiteChat[20:25:0:736] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {\n      \"RoomId\" : \"live_laoda\"\n   },\n   \"Head\" : {\n      \"Command\" : \"live_engine_srv.get_av_flag\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw==\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"live_laoda\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"live_engine_srv.get_av_flag"}] 
+basic.js:1 LiteChat[20:25:0:736] <INFO> [getUserProfile] getUserProfile success userIDList.length:1 undefined
+basic.js:1 LiteChat[20:25:0:737] <DEBUG> [callExperimentalAPI.reportTUIFeatureUsage start params: {"atomicStoreID":1104,"uiPlatform":51}] 
+basic.js:1 LiteChat[20:25:0:737] <INFO> [reportTUIFeatureUsage] atomicStoreID: 1104
+VM3224:5 [tuikit engine wasm] [room_engine_wasm.cc:465] jS call WASM getUserList [next_sequence:0]
+VM3224:5 [tuikit engine wasm] [user_manager.cc:95] |GetUserList|room_id:live_laoda, cursor:0, count:50, string_cursor:
+VM3224:5 TRTC[20:25:00:737] <INFO> [↑tc1] trtcCloud.callExperimentalAPI {"api":"KeyMetricsStats","params":{"base":10,"key":102804,"opt":"number","value":50,"version":"3.6.2.76"}}
+
+VM3224:5 [tuikit engine wasm] [user_list_handler.cc:158] |GetLiveUserList|fetch user list from cloud, room_id:live_laoda, cursor:
+VM3234:7 LiteChat[20:25:0:738] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {\n      \"Next\" : \"\"\n   },\n   \"Head\" : {\n      \"Command\" : \"live_engine_srv.get_member_list\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw==\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"live_laoda\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"live_engine_srv.get_member_list"}] 
+basic.js:1 LiteChat[20:25:0:740] <DEBUG> [callExperimentalAPI.reportTUIFeatureUsage start params: {"atomicStoreID":1112,"uiPlatform":51}] 
+basic.js:1 LiteChat[20:25:0:741] <INFO> [reportTUIFeatureUsage] atomicStoreID: 1112
+trtc-cloud-js-sdk.js:3898 TRTC[20:25:00:741] <INFO> [↑roomEngine2] liveGiftManager.getGiftList with:
+index.esm.js:3 20:25:00.741 liveGiftManager.getGiftList with: live_laoda
+VM3224:5 [tuikit engine wasm] [live_gift_extension.cc:90] |GetGiftList|room_id: live_laoda, i18n_language: en
+VM3234:7 LiteChat[20:25:0:741] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {\n      \"Language\" : \"en\"\n   },\n   \"Head\" : {\n      \"Command\" : \"live_engine_srv.get_gift_list\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw==\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"live_laoda\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"live_engine_srv.get_gift_list"}] 
+index.esm.js:3 20:25:00.742 listen for event: onRemoteUserEnterRoom
+index.esm.js:3 20:25:00.742 listen for event: onRemoteUserLeaveRoom
+LivePlayer.tsx:57 Joined live: live_laoda host: laoda isFromPreview: false
+index.esm.js:3 20:25:00.743 [tim] call getUserProfile success
+VM3224:5 [tuikit engine wasm] [user_info_fetcher.cc:754] |SynchronizeAdministratorList|room_id:live_laoda
+VM3234:7 LiteChat[20:25:0:744] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {},\n   \"Head\" : {\n      \"Command\" : \"live_engine_srv.get_admin_list\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw==\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"live_laoda\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"live_engine_srv.get_admin_list"}] 
+basic.js:1 LiteChat[20:25:0:779] <DEBUG> [_getLiveHistoryMessages] LiveHandler._getLiveHistoryMessages failed, groupID:live_laoda info:undefined
+VM3224:5 [tuikit engine wasm] [live_gift_extension.cc:125] |OnGetGiftList|room_id:live_laoda, i18n_language: en, gift_category:<{"categoryID":"c002","desc":"Party Gifts","extensionInfo":{},"giftList":[{"coins":100,"desc":"","extensionInfo":{},"giftID":"g9","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/jinsepaoche.png","level":1,"name":"Luxury Sedan","resourceUrl":""},{"coins":200,"desc":"","extensionInfo":{},"giftID":"g10","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/youting.png","level":1,"name":"Yacht","resourceUrl":""},{"coins":500,"desc":"","extensionInfo":{},"giftID":"g11","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/chibang.png","level":1,"name":"Wings","resourceUrl":""},{"coins":666,"desc":"","extensionInfo":{},"giftID":"g12","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/jianianhua.png","level":1,"name":"Carnival","resourceUrl":""},{"coins":888,"desc":"","extensionInfo":{},"giftID":"g13","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/zhishengji.png","level":1,"name":"Helicopter","resourceUrl":""},{"coins":1000,"desc":"","extensionInfo":{},"giftID":"g14","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/huojian.png","level":1,"name":"Rocket","resourceUrl":""}],"name":"Party"}
+,{"categoryID":"c003","desc":"Exclusive Gifts","extensionInfo":{},"giftList":[{"coins":1,"desc":"","extensionInfo":{},"giftID":"g1","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/dianzan.png","level":1,"name":"Like","resourceUrl":""},{"coins":2,"desc":"","extensionInfo":{},"giftID":"g2","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/bixin.png","level":1,"name":"Heart","resourceUrl":""},{"coins":5,"desc":"","extensionInfo":{},"giftID":"g3","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/kiss.png","level":1,"name":"Kiss","resourceUrl":""},{"coins":20,"desc":"","extensionInfo":{},"giftID":"g5","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/bingqilin.png","level":1,"name":"Ice-cream","resourceUrl":""},{"coins":50,"desc":"","extensionInfo":{},"giftID":"g6","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/dangao.png","level":1,"name":"Cake","resourceUrl":""},{"coins":66,"desc":"","extensionInfo":{},"giftID":"g7","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/meigui.png","level":1,"name":"Rose","resourceUrl":""},{"coins":88,"desc":"","extensionInfo":{},"giftID":"g8","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/xiaoxiong.png","level":1,"name":"Toy","resourceUrl":""}],"name":"Exclusive"}
+,{"categoryID":"c004","desc":"Hyper Gifts","extensionInfo":{},"giftList":[{"coins":2000,"desc":"","extensionInfo":{},"giftID":"g15","iconUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/svga/cat.png","level":1,"name":"Cat","resourceUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/svga/cat.svga"},{"coins":3000,"desc":"","extensionInfo":{},"giftID":"g16","iconUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/svga/car.png","level":1,"name":"Car","resourceUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/svga/car.svga"},{"coins":5000,"desc":"","extensionInfo":{},"giftID":"g17","iconUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/svga/sports_car.png","level":1,"name":"Sports car","resourceUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/svga/sports_car.svga"},{"coins":5000,"desc":"","extensionInfo":{},"giftID":"g18","iconUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/mp4/thumbnail/OnlyYou.png","level":1,"name":"OnlyYou","resourceUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/mp4/OnlyYou.mp4"},{"coins":5000,"desc":"","extensionInfo":{},"giftID":"g19","iconUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/mp4/thumbnail/RomanticSail.png","level":1,"name":"RomanticSail","resourceUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/mp4/RomanticSail.mp4"}],"name":"Hyper"}
+,>
+0049cb3e:0x102abc TRTC[20:25:00:790] <INFO> [↑roomEngine2] liveGiftManager.getGiftList success. 
+0049cb3e:0x102abc 20:25:00.790 liveGiftManager.getGiftList success.  {"giftCategoryList":[{"categoryID":"c002","desc":"Party Gifts","extensionInfo":{},"giftList":[{"coins":100,"desc":"","extensionInfo":{},"giftID":"g9","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/jinsepaoche.png","level":1,"name":"Luxury Sedan","resourceUrl":""},{"coins":200,"desc":"","extensionInfo":{},"giftID":"g10","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/youting.png","level":1,"name":"Yacht","resourceUrl":""},{"coins":500,"desc":"","extensionInfo":{},"giftID":"g11","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/chibang.png","level":1,"name":"Wings","resourceUrl":""},{"coins":666,"desc":"","extensionInfo":{},"giftID":"g12","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/jianianhua.png","level":1,"name":"Carnival","resourceUrl":""},{"coins":888,"desc":"","extensionInfo":{},"giftID":"g13","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/zhishengji.png","level":1,"name":"Helicopter","resourceUrl":""},{"coins":1000,"desc":"","extensionInfo":{},"giftID":"g14","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/huojian.png","level":1,"name":"Rocket","resourceUrl":""}],"name":"Party"},{"categoryID":"c003","desc":"Exclusive Gifts","extensionInfo":{},"giftList":[{"coins":1,"desc":"","extensionInfo":{},"giftID":"g1","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/dianzan.png","level":1,"name":"Like","resourceUrl":""},{"coins":2,"desc":"","extensionInfo":{},"giftID":"g2","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/bixin.png","level":1,"name":"Heart","resourceUrl":""},{"coins":5,"desc":"","extensionInfo":{},"giftID":"g3","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/kiss.png","level":1,"name":"Kiss","resourceUrl":""},{"coins":20,"desc":"","extensionInfo":{},"giftID":"g5","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/bingqilin.png","level":1,"name":"Ice-cream","resourceUrl":""},{"coins":50,"desc":"","extensionInfo":{},"giftID":"g6","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/dangao.png","level":1,"name":"Cake","resourceUrl":""},{"coins":66,"desc":"","extensionInfo":{},"giftID":"g7","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/meigui.png","level":1,"name":"Rose","resourceUrl":""},{"coins":88,"desc":"","extensionInfo":{},"giftID":"g8","iconUrl":"https://liteav.sdk.qcloud.com/app/res/picture/live/gift/xiaoxiong.png","level":1,"name":"Toy","resourceUrl":""}],"name":"Exclusive"},{"categoryID":"c004","desc":"Hyper Gifts","extensionInfo":{},"giftList":[{"coins":2000,"desc":"","extensionInfo":{},"giftID":"g15","iconUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/svga/cat.png","level":1,"name":"Cat","resourceUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/svga/cat.svga"},{"coins":3000,"desc":"","extensionInfo":{},"giftID":"g16","iconUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/svga/car.png","level":1,"name":"Car","resourceUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/svga/car.svga"},{"coins":5000,"desc":"","extensionInfo":{},"giftID":"g17","iconUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/svga/sports_car.png","level":1,"name":"Sports car","resourceUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/svga/sports_car.svga"},{"coins":5000,"desc":"","extensionInfo":{},"giftID":"g18","iconUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/mp4/thumbnail/OnlyYou.png","level":1,"name":"OnlyYou","resourceUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/mp4/OnlyYou.mp4"},{"coins":5000,"desc":"","extensionInfo":{},"giftID":"g19","iconUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/mp4/thumbnail/RomanticSail.png","level":1,"name":"RomanticSail","resourceUrl":"https://dldir1.qq.com/hudongzhibo/TRTC/TUIKit/Gift/mp4/RomanticSail.mp4"}],"name":"Hyper"}]}
+VM3224:5 [tuikit engine wasm] [seat_layout_handler.cc:1025] |HandleSeatedUserAVFlagChanged|data:{
+   "AVFlagList" : [
+      {
+         "AVFlag" : 3,
+         "UserId" : "laoda"
+      }
+   ],
+   "AVFlagSeq" : 2
+}
+, reason:AVFlagSynchronize, seq:2, current seq:0
+VM3224:5 [tuikit engine wasm] [room_pipeline_client.cc:161] onUserAudioStateChanged: [user_id:laoda, has_audio:1, reason:by self]
+0049cb3e:0xce3b6 TRTC[20:25:00:813] <INFO> [↑roomEngine3] RoomEngine received event: [onUserAudioStateChanged] {"userId":"laoda","hasAudio":true,"reason":0}
+VM3224:5 [tuikit engine wasm] [user_list_handler.cc:199] |OnGetLiveUserList|request_id:1e2ef75c-1eb7-4518-a84a-186d091dee2b, room_id:live_laoda, user list size:3, cursor:, user_count:3
+VM3224:5 [tuikit engine wasm] [room_pipeline_client.cc:83] onRoomUserCountChanged: [room_id:live_laoda, userCount:3]
+0049cb3e:0xce3b6 20:25:00.821 RoomEngine received event: [onRoomUserCountChanged] {"roomId":"live_laoda","userCount":3}
+VM3234:7 TRTC[20:25:00:821] <DEBUG> [↑roomEngine3] [tim] getUserProfile with params {"userIDList":["951265311","991982884","laoda"]}
+VM3234:7 LiteChat[20:25:0:821] <DEBUG> [getUserProfile] getUserProfile start params: [{"userIDList":["951265311","991982884","laoda"]}]
+basic.js:1 LiteChat[20:25:0:823] <INFO> [getUserProfile] getUserProfile success userIDList.length:3 undefined
+index.esm.js:3 20:25:00.823 [tim] call getUserProfile success
+VM3224:5 [tuikit engine wasm] [user_info_fetcher.cc:747] |SynchronizeAdministratorList|pending, last synchronize task is running
+VM3224:5 [tuikit engine wasm] [user_info_fetcher.cc:806] |OnSynchronizeAdministratorList|get admin list from cloud, room_id:live_laoda, size:0, admins:{ }
+VM3224:5 [tuikit engine wasm] [user_info_fetcher.cc:115] |GetUsersInfo|ignore, user_id_set empty
+VM3224:5 [tuikit engine wasm] [user_info_fetcher.cc:584] |SynchronizeMessageDisabledUserList|room_id:live_laoda
+VM3234:7 LiteChat[20:25:0:854] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {},\n   \"Head\" : {\n      \"Command\" : \"live_engine_srv.get_muted_member_list\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw==\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"live_laoda\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"live_engine_srv.get_muted_member_list"}] 
+VM3224:5 [tuikit engine wasm] [user_info_fetcher.cc:573] |SynchronizeMessageDisabledUserList|pending, last synchronize task is running
+VM3224:5 [tuikit engine wasm] [live_connection_extension.cc:791] |HandleSynchronizeConnectedUserListResponse|request_id:1e2ef75c-2890-49c0-9308-e15f28eeaa4c, room_id:live_laoda, connected_user_list size:0, cloud_update_time:1768998300, template_id:0, extension_info:
+basic.js:1 LiteChat[20:25:0:946] <DEBUG> [getGroupApplicationList] GetGroupApplicationList.getGroupApplicationList ok.
+VM3224:5 [tuikit engine wasm] [seat_info_fetcher.cc:227] |OnSynchronizeSeatInfo|request_id:1e2ef75c-e6b7-410f-99b2-026e63c30106, room_id:live_laoda, seat list count:9, seat_info:<{"avatarUrl":"","height":0,"index":0,"isAudioLocked":false,"isLocked":false,"isSeatLocked":false,"isVideoLocked":false,"nameCard":"","roomId":"live_laoda","seatIndex":0,"takeSeatTimestamp":1768994724,"userAvatar":"","userCameraStatus":0,"userId":"laoda","userMicrophoneStatus":0,"userName":"","userSuspendStatus":0,"width":0,"x":0,"y":0,"zorder":0}
+,{"avatarUrl":"","height":0,"index":1,"isAudioLocked":false,"isLocked":false,"isSeatLocked":false,"isVideoLocked":false,"nameCard":"","roomId":"live_laoda","seatIndex":1,"takeSeatTimestamp":0,"userAvatar":"","userCameraStatus":0,"userId":"","userMicrophoneStatus":0,"userName":"","userSuspendStatus":0,"width":0,"x":0,"y":0,"zorder":0}
+,{"avatarUrl":"","height":0,"index":2,"isAudioLocked":false,"isLocked":false,"isSeatLocked":false,"isVideoLocked":false,"nameCard":"","roomId":"live_laoda","seatIndex":2,"takeSeatTimestamp":0,"userAvatar":"","userCameraStatus":0,"userId":"","userMicrophoneStatus":0,"userName":"","userSuspendStatus":0,"width":0,"x":0,"y":0,"zorder":0}
+,{"avatarUrl":"","height":0,"index":3,"isAudioLocked":false,"isLocked":false,"isSeatLocked":false,"isVideoLocked":false,"nameCard":"","roomId":"live_laoda","seatIndex":3,"takeSeatTimestamp":0,"userAvatar":"","userCameraStatus":0,"userId":"","userMicrophoneStatus":0,"userName":"","userSuspendStatus":0,"width":0,"x":0,"y":0,"zorder":0}
+,{"avatarUrl":"","height":0,"index":4,"isAudioLocked":false,"isLocked":false,"isSeatLocked":false,"isVideoLocked":false,"nameCard":"","roomId":"live_laoda","seatIndex":4,"takeSeatTimestamp":0,"userAvatar":"","userCameraStatus":0,"userId":"","userMicrophoneStatus":0,"userName":"","userSuspendStatus":0,"width":0,"x":0,"y":0,"zorder":0}
+,{"avatarUrl":"","height":0,"index":5,"isAudioLocked":false,"isLocked":false,"isSeatLocked":false,"isVideoLocked":false,"nameCard":"","roomId":"live_laoda","seatIndex":5,"takeSeatTimestamp":0,"userAvatar":"","userCameraStatus":0,"userId":"","userMicrophoneStatus":0,"userName":"","userSuspendStatus":0,"width":0,"x":0,"y":0,"zorder":0}
+,{"avatarUrl":"","height":0,"index":6,"isAudioLocked":false,"isLocked":false,"isSeatLocked":false,"isVideoLocked":false,"nameCard":"","roomId":"live_laoda","seatIndex":6,"takeSeatTimestamp":0,"userAvatar":"","userCameraStatus":0,"userId":"","userMicrophoneStatus":0,"userName":"","userSuspendStatus":0,"width":0,"x":0,"y":0,"zorder":0}
+,{"avatarUrl":"","height":0,"index":7,"isAudioLocked":false,"isLocked":false,"isSeatLocked":false,"isVideoLocked":false,"nameCard":"","roomId":"live_laoda","seatIndex":7,"takeSeatTimestamp":0,"userAvatar":"","userCameraStatus":0,"userId":"","userMicrophoneStatus":0,"userName":"","userSuspendStatus":0,"width":0,"x":0,"y":0,"zorder":0}
+,{"avatarUrl":"","height":0,"index":8,"isAudioLocked":false,"isLocked":false,"isSeatLocked":false,"isVideoLocked":false,"nameCard":"","roomId":"live_laoda","seatIndex":8,"takeSeatTimestamp":0,"userAvatar":"","userCameraStatus":0,"userId":"","userMicrophoneStatus":0,"userName":"","userSuspendStatus":0,"width":0,"x":0,"y":0,"zorder":0}
+,>
+VM3234:7 TRTC[20:25:00:968] <DEBUG> [↑roomEngine3] [tim] getUserProfile with params {"userIDList":["laoda"]}
+VM3234:7 LiteChat[20:25:0:968] <DEBUG> [getUserProfile] getUserProfile start params: [{"userIDList":["laoda"]}]
+basic.js:1 LiteChat[20:25:0:969] <INFO> [getUserProfile] getUserProfile success userIDList.length:1 undefined
+index.esm.js:3 20:25:00.970 [tim] call getUserProfile success
+VM3224:5 [tuikit engine wasm] [seat_info_fetcher.cc:281] |HandleSeatInfoChangedData|is_local_exist:0, changed_source:synchronize, room_id:live_laoda, local_sequence:0, cloud sequence:1
+VM3224:5 [tuikit engine wasm] [seat_layout_handler.cc:488] |HandleSeatLayoutChangedForAnchor|ignore, not use anchor layout, invoker_name:SeatListChanged
+VM3224:5 [tuikit engine wasm] [seat_info_fetcher.cc:365] |UpdateLocalSeatList|ignore, room_id: live_laoda, is_joined_room:1, room_type:live, invoker_name:synchronize
+avchatroom.js:1 MessageParser._sortServerMessageList groupID:live_laoda count:1 sequenceList:176
+VM3224:5 [tuikit engine wasm] [im_event_channel_wasm.cc:71] js notify Native OnJSEvent, [event_id:onRoomCustomDataReceived]
+VM3224:5 [tuikit engine wasm] [user_list_handler.cc:273] |ProcessUserListInsideRoomChangedNotify|room_id:live_laoda, user_count:3, type:1, users:{ 951265311 }
+VM3224:5 [tuikit engine wasm] [im_controller_wasm.cc:187] |GetUserInfoList|get users info from local
+VM3224:5 [tuikit engine wasm] [user_info_fetcher.cc:573] |SynchronizeMessageDisabledUserList|pending, last synchronize task is running
+avchatroom.js:1 MessageParser._onLiveCustomData groupID:live_laoda sequence:176 time:1768998300 data:{"Head":{"Version":2,"Command":"live_engine_srv.member_changed_notify","RoomId":"live_laoda","ProfileList":[{"UserId":"951265311","UserName":"951265311","AvatarUrl":"","Gender":"Gender_Type_Unknown","Level":0,"ExtensionData":{}}]},"Data":{"Type":1,"MemberCount":3,"ViewCount":101,"MemberList":[{"Member_Account":"951265311"}]}}
+VM3224:5 [tuikit engine wasm] [user_info_fetcher.cc:656] |OnSynchronizeMessageDisabledUserList|request_id:1e2ef75c-a8aa-4d43-ae2c-18303ff18468, room_id:live_laoda, users:{ 951265311 }
+VM3224:5 [tuikit engine wasm] [room_engine_wasm.cc:469] wASM notify JS [user_list:{"nextSequence":0,"userInfoList":[{"avatarUrl":"","hasAudioStream":false,"hasScreenStream":false,"hasVideoStream":false,"isMessageDisabled":false,"level":0,"nameCard":"","roomCustomInfo":{},"userId":"951265311","userName":"951265311","userRole":2},{"avatarUrl":"https://liteav.sdk.qcloud.com/app/res/picture/voiceroom/avatar/user_avatar3.png","hasAudioStream":false,"hasScreenStream":false,"hasVideoStream":false,"isMessageDisabled":false,"level":0,"nameCard":"","roomCustomInfo":{},"userId":"991982884","userName":"user_1","userRole":2},{"avatarUrl":"https://liteav.sdk.qcloud.com/app/res/picture/voiceroom/avatar/user_avatar2.png","hasAudioStream":false,"hasScreenStream":false,"hasVideoStream":false,"isMessageDisabled":false,"level":0,"nameCard":"","roomCustomInfo":{},"userId":"laoda","userName":"胖娃","userRole":0}]}
+]
+0049cb3e:0x102abc TRTC[20:25:01:014] <DEBUG> [↑roomEngine2] roomEngine.getUserList success {"nextSequence":0,"userInfoList":[{"avatarUrl":"","hasAudioStream":false,"hasScreenStream":false,"hasVideoStream":false,"isMessageDisabled":false,"level":0,"nameCard":"","roomCustomInfo":{},"userId":"951265311","userName":"951265311","userRole":2},{"avatarUrl":"https://liteav.sdk.qcloud.com/app/res/picture/voiceroom/avatar/user_avatar3.png","hasAudioStream":false,"hasScreenStream":false,"hasVideoStream":false,"isMessageDisabled":false,"level":0,"nameCard":"","roomCustomInfo":{},"userId":"991982884","userName":"user_1","userRole":2},{"avatarUrl":"https://liteav.sdk.qcloud.com/app/res/picture/voiceroom/avatar/user_avatar2.png","hasAudioStream":false,"hasScreenStream":false,"hasVideoStream":false,"isMessageDisabled":false,"level":0,"nameCard":"","roomCustomInfo":{},"userId":"laoda","userName":"胖娃","userRole":0}]}
+VM3224:5 [tuikit engine wasm] [room_pipeline_client.cc:130] onRemoteUserEnterRoom: [room_id:live_laoda, user_id:951265311]
+0049cb3e:0xce3b6 20:25:01.015 RoomEngine received event: [onRemoteUserEnterRoom] {"roomId":"live_laoda","userInfo":{"avatarUrl":"","hasAudioStream":false,"hasScreenStream":false,"hasVideoStream":false,"isMessageDisabled":false,"level":0,"nameCard":"","roomCustomInfo":{},"userId":"951265311","userName":"951265311","userRole":2}}
+VM3234:7 LiteChat[20:25:6:781] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {\n      \"LongPollingKeyList\" : [\n         \"3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw==\"\n      ],\n      \"RoomIdList\" : [ \"live_laoda\" ]\n   },\n   \"Head\" : {\n      \"Command\" : \"live_engine_srv.heart_beat\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"live_engine_srv.heart_beat"}] 
+VM3234:7 LiteChat[20:25:12:830] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {\n      \"LongPollingKeyList\" : [\n         \"3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw==\"\n      ],\n      \"RoomIdList\" : [ \"live_laoda\" ]\n   },\n   \"Head\" : {\n      \"Command\" : \"live_engine_srv.heart_beat\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"live_engine_srv.heart_beat"}] 
+VM3234:7 LiteChat[20:25:18:880] <DEBUG> [callExperimentalAPI.sendRoomCustomData start params: {"data":"{\n   \"Body\" : {\n      \"LongPollingKeyList\" : [\n         \"3+VFlm8q8OeLf8lzo9BXxo/V9oHWYyWi6IknHSS2mNP4IO03WmXghK6T2WR+AFE5fnB+PxDuAcT8iwH+o1bQEw==\"\n      ],\n      \"RoomIdList\" : [ \"live_laoda\" ]\n   },\n   \"Head\" : {\n      \"Command\" : \"live_engine_srv.heart_beat\",\n      \"DeviceName\" : \"MacOS\",\n      \"LongPollingKey\" : \"\",\n      \"OSName\" : \"Chrome\",\n      \"OSVersion\" : \"143.0.0.0\",\n      \"RoomId\" : \"\",\n      \"SdkVersion\" : \"3.6.2.76\",\n      \"Version\" : 2\n   }\n}\n","serviceCommand":"live_engine_srv.heart_beat"}] 
